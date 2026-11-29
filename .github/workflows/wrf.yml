@@ -1,0 +1,41 @@
+name: Modelo WRF SMN
+on:
+  schedule:
+    - cron: "17 * * * *"      # cada hora, a los 17 minutos (hora UTC)
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Mandar de nuevo la última corrida aunque ya se haya mandado"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: wrf
+  cancel-in-progress: false
+jobs:
+  wrf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Instalar librerías
+        run: pip install numpy netCDF4
+      - name: Bajar el WRF y mandarlo al worker
+        env:
+          RELEVO_SECRET: ${{ secrets.RELEVO_SECRET }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+          WRF_FORZAR: ${{ github.event.inputs.forzar == 'true' && '1' || '0' }}
+        run: python wrf/wrf.py
+      - name: Anotar la corrida en el repositorio
+        run: |
+          if [ -n "$(git status --porcelain estado)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add estado/ultima-corrida.txt
+            git commit -m "Corrida WRF $(head -1 estado/ultima-corrida.txt)"
+            git push
+          fi
