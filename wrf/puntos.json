@@ -1,0 +1,767 @@
+[
+{
+"id": "aguas-verdes-buenos-aires",
+"nombre": "Aguas Verdes",
+"prov": "Buenos Aires",
+"lat": -36.6369,
+"lon": -56.6901,
+"mira": 94,
+"reparado": false
+},
+{
+"id": "arenas-verdes-buenos-aires",
+"nombre": "Arenas Verdes",
+"prov": "Buenos Aires",
+"lat": -38.5451,
+"lon": -58.5573,
+"mira": 157,
+"reparado": false
+},
+{
+"id": "atlantida-buenos-aires",
+"nombre": "Atlántida",
+"prov": "Buenos Aires",
+"lat": -37.8477,
+"lon": -57.5133,
+"mira": 112,
+"reparado": false
+},
+{
+"id": "bahia-san-blas-buenos-aires",
+"nombre": "Bahía San Blas",
+"prov": "Buenos Aires",
+"lat": -40.5547,
+"lon": -62.2368,
+"mira": 125,
+"reparado": false
+},
+{
+"id": "balneario-orense-buenos-aires",
+"nombre": "Balneario Orense",
+"prov": "Buenos Aires",
+"lat": -38.8074,
+"lon": -59.7375,
+"mira": 155,
+"reparado": false
+},
+{
+"id": "balneario-pehuen-co-buenos-aires",
+"nombre": "Balneario Pehuen Co",
+"prov": "Buenos Aires",
+"lat": -38.9999,
+"lon": -61.5537,
+"mira": 146,
+"reparado": false
+},
+{
+"id": "balneario-san-cayetano-buenos-aires",
+"nombre": "Balneario San Cayetano",
+"prov": "Buenos Aires",
+"lat": -38.7481,
+"lon": -59.4305,
+"mira": 163,
+"reparado": false
+},
+{
+"id": "balneario-sauce-grande-buenos-aires",
+"nombre": "Balneario Sauce Grande",
+"prov": "Buenos Aires",
+"lat": -38.9938,
+"lon": -61.208,
+"mira": 155,
+"reparado": false
+},
+{
+"id": "camet-norte-buenos-aires",
+"nombre": "Camet Norte",
+"prov": "Buenos Aires",
+"lat": -37.8245,
+"lon": -57.4918,
+"mira": 115,
+"reparado": false
+},
+{
+"id": "carilo-buenos-aires",
+"nombre": "Cariló",
+"prov": "Buenos Aires",
+"lat": -37.1652,
+"lon": -56.8988,
+"mira": 120,
+"reparado": false
+},
+{
+"id": "carmen-de-patagones-buenos-aires",
+"nombre": "Carmen de Patagones",
+"prov": "Buenos Aires",
+"lat": -40.8025,
+"lon": -62.9836,
+"mira": null,
+"reparado": true
+},
+{
+"id": "chapadmalal-buenos-aires",
+"nombre": "Chapadmalal",
+"prov": "Buenos Aires",
+"lat": -38.1709,
+"lon": -57.6398,
+"mira": 142,
+"reparado": false
+},
+{
+"id": "claromeco-buenos-aires",
+"nombre": "Claromecó",
+"prov": "Buenos Aires",
+"lat": -38.854,
+"lon": -60.0728,
+"mira": 164,
+"reparado": false
+},
+{
+"id": "claromeco-balneario-buenos-aires",
+"nombre": "Claromecó (Balneario)",
+"prov": "Buenos Aires",
+"lat": -38.8548,
+"lon": -60.0709,
+"mira": 164,
+"reparado": false
+},
+{
+"id": "costa-bonita-buenos-aires",
+"nombre": "Costa Bonita",
+"prov": "Buenos Aires",
+"lat": -38.56,
+"lon": -58.6285,
+"mira": 166,
+"reparado": false
+},
+{
+"id": "dunamar-buenos-aires",
+"nombre": "Dunamar",
+"prov": "Buenos Aires",
+"lat": -38.8586,
+"lon": -60.0862,
+"mira": 161,
+"reparado": false
+},
+{
+"id": "el-marquesado-buenos-aires",
+"nombre": "El Marquesado",
+"prov": "Buenos Aires",
+"lat": -38.2286,
+"lon": -57.7544,
+"mira": 150,
+"reparado": false
+},
+{
+"id": "frente-mar-buenos-aires",
+"nombre": "Frente Mar",
+"prov": "Buenos Aires",
+"lat": -37.8588,
+"lon": -57.5135,
+"mira": 112,
+"reparado": false
+},
+{
+"id": "general-lavalle-buenos-aires",
+"nombre": "General Lavalle",
+"prov": "Buenos Aires",
+"lat": -36.4081,
+"lon": -56.9434,
+"mira": 23,
+"reparado": true
+},
+{
+"id": "ingeniero-white-buenos-aires",
+"nombre": "Ingeniero White",
+"prov": "Buenos Aires",
+"lat": -38.7795,
+"lon": -62.2656,
+"mira": 148,
+"reparado": true
+},
+{
+"id": "la-baliza-buenos-aires",
+"nombre": "La Baliza",
+"prov": "Buenos Aires",
+"lat": -37.7716,
+"lon": -57.4473,
+"mira": 120,
+"reparado": false
+},
+{
+"id": "la-caleta-buenos-aires",
+"nombre": "La Caleta",
+"prov": "Buenos Aires",
+"lat": -37.7826,
+"lon": -57.4599,
+"mira": 120,
+"reparado": false
+},
+{
+"id": "las-toninas-buenos-aires",
+"nombre": "Las Toninas",
+"prov": "Buenos Aires",
+"lat": -36.4883,
+"lon": -56.705,
+"mira": 97,
+"reparado": false
+},
+{
+"id": "lucila-del-mar-buenos-aires",
+"nombre": "Lucila del Mar",
+"prov": "Buenos Aires",
+"lat": -36.6602,
+"lon": -56.6825,
+"mira": 95,
+"reparado": false
+},
+{
+"id": "mar-azul-buenos-aires",
+"nombre": "Mar Azul",
+"prov": "Buenos Aires",
+"lat": -37.3368,
+"lon": -57.0295,
+"mira": 118,
+"reparado": false
+},
+{
+"id": "mar-chiquita-buenos-aires",
+"nombre": "Mar Chiquita",
+"prov": "Buenos Aires",
+"lat": -37.7455,
+"lon": -57.4254,
+"mira": 122,
+"reparado": false
+},
+{
+"id": "mar-de-ajo-buenos-aires",
+"nombre": "Mar de Ajó",
+"prov": "Buenos Aires",
+"lat": -36.7296,
+"lon": -56.6773,
+"mira": 97,
+"reparado": false
+},
+{
+"id": "mar-de-ajo-san-bernardo-buenos-aires",
+"nombre": "Mar de Ajó - San Bernardo",
+"prov": "Buenos Aires",
+"lat": -36.6971,
+"lon": -56.6811,
+"mira": 95,
+"reparado": false
+},
+{
+"id": "mar-de-ajo-norte-buenos-aires",
+"nombre": "Mar de Ajó Norte",
+"prov": "Buenos Aires",
+"lat": -36.7171,
+"lon": -56.6771,
+"mira": 98,
+"reparado": false
+},
+{
+"id": "mar-de-cobo-buenos-aires",
+"nombre": "Mar de Cobo",
+"prov": "Buenos Aires",
+"lat": -37.7763,
+"lon": -57.4511,
+"mira": 120,
+"reparado": false
+},
+{
+"id": "mar-de-las-pampas-buenos-aires",
+"nombre": "Mar de las Pampas",
+"prov": "Buenos Aires",
+"lat": -37.3266,
+"lon": -57.0225,
+"mira": 118,
+"reparado": false
+},
+{
+"id": "mar-del-plata-buenos-aires",
+"nombre": "Mar del Plata",
+"prov": "Buenos Aires",
+"lat": -38.0065,
+"lon": -57.5438,
+"mira": 102,
+"reparado": false
+},
+{
+"id": "mar-del-sur-buenos-aires",
+"nombre": "Mar del Sur",
+"prov": "Buenos Aires",
+"lat": -38.3437,
+"lon": -57.9922,
+"mira": 150,
+"reparado": false
+},
+{
+"id": "mar-del-tuyu-buenos-aires",
+"nombre": "Mar del Tuyú",
+"prov": "Buenos Aires",
+"lat": -36.5739,
+"lon": -56.6909,
+"mira": 91,
+"reparado": false
+},
+{
+"id": "marisol-buenos-aires",
+"nombre": "Marisol",
+"prov": "Buenos Aires",
+"lat": -38.9205,
+"lon": -60.535,
+"mira": 162,
+"reparado": false
+},
+{
+"id": "miramar-buenos-aires",
+"nombre": "Miramar",
+"prov": "Buenos Aires",
+"lat": -38.2705,
+"lon": -57.8398,
+"mira": 145,
+"reparado": false
+},
+{
+"id": "monte-hermoso-buenos-aires",
+"nombre": "Monte Hermoso",
+"prov": "Buenos Aires",
+"lat": -38.9867,
+"lon": -61.2909,
+"mira": 154,
+"reparado": false
+},
+{
+"id": "necochea-buenos-aires",
+"nombre": "Necochea",
+"prov": "Buenos Aires",
+"lat": -38.5712,
+"lon": -58.7262,
+"mira": 162,
+"reparado": false
+},
+{
+"id": "necochea-quequen-buenos-aires",
+"nombre": "Necochea - Quequén",
+"prov": "Buenos Aires",
+"lat": -38.5545,
+"lon": -58.7392,
+"mira": 165,
+"reparado": false
+},
+{
+"id": "ostende-buenos-aires",
+"nombre": "Ostende",
+"prov": "Buenos Aires",
+"lat": -37.1297,
+"lon": -56.8712,
+"mira": 123,
+"reparado": false
+},
+{
+"id": "pinamar-buenos-aires",
+"nombre": "Pinamar",
+"prov": "Buenos Aires",
+"lat": -37.1138,
+"lon": -56.8581,
+"mira": 123,
+"reparado": false
+},
+{
+"id": "playa-dorada-buenos-aires",
+"nombre": "Playa Dorada",
+"prov": "Buenos Aires",
+"lat": -37.8735,
+"lon": -57.5192,
+"mira": 110,
+"reparado": false
+},
+{
+"id": "punta-alta-buenos-aires",
+"nombre": "Punta Alta",
+"prov": "Buenos Aires",
+"lat": -38.8782,
+"lon": -62.0795,
+"mira": 236,
+"reparado": true
+},
+{
+"id": "quequen-buenos-aires",
+"nombre": "Quequén",
+"prov": "Buenos Aires",
+"lat": -38.5661,
+"lon": -58.7062,
+"mira": 165,
+"reparado": false
+},
+{
+"id": "reta-buenos-aires",
+"nombre": "Reta",
+"prov": "Buenos Aires",
+"lat": -38.8949,
+"lon": -60.3449,
+"mira": 163,
+"reparado": false
+},
+{
+"id": "reta-balneario-buenos-aires",
+"nombre": "Reta (Balneario)",
+"prov": "Buenos Aires",
+"lat": -38.922,
+"lon": -60.283,
+"mira": 159,
+"reparado": false
+},
+{
+"id": "san-bernardo-buenos-aires",
+"nombre": "San Bernardo",
+"prov": "Buenos Aires",
+"lat": -36.6868,
+"lon": -56.6791,
+"mira": 98,
+"reparado": false
+},
+{
+"id": "san-clemente-del-tuyu-buenos-aires",
+"nombre": "San Clemente del Tuyú",
+"prov": "Buenos Aires",
+"lat": -36.3542,
+"lon": -56.7257,
+"mira": 83,
+"reparado": false
+},
+{
+"id": "santa-clara-del-mar-buenos-aires",
+"nombre": "Santa Clara del Mar",
+"prov": "Buenos Aires",
+"lat": -37.8374,
+"lon": -57.502,
+"mira": 115,
+"reparado": false
+},
+{
+"id": "santa-elena-buenos-aires",
+"nombre": "Santa Elena",
+"prov": "Buenos Aires",
+"lat": -37.8636,
+"lon": -57.5172,
+"mira": 112,
+"reparado": false
+},
+{
+"id": "santa-teresita-buenos-aires",
+"nombre": "Santa Teresita",
+"prov": "Buenos Aires",
+"lat": -36.5406,
+"lon": -56.6929,
+"mira": 91,
+"reparado": false
+},
+{
+"id": "santa-teresita-mar-del-tuyu-buenos-aires",
+"nombre": "Santa Teresita - Mar del Tuyú",
+"prov": "Buenos Aires",
+"lat": -36.5814,
+"lon": -56.6899,
+"mira": 91,
+"reparado": false
+},
+{
+"id": "valeria-del-mar-buenos-aires",
+"nombre": "Valeria del Mar",
+"prov": "Buenos Aires",
+"lat": -37.1457,
+"lon": -56.882,
+"mira": 123,
+"reparado": false
+},
+{
+"id": "villa-general-arias-buenos-aires",
+"nombre": "Villa General Arias",
+"prov": "Buenos Aires",
+"lat": -38.8095,
+"lon": -62.101,
+"mira": 223,
+"reparado": true
+},
+{
+"id": "villa-gesell-buenos-aires",
+"nombre": "Villa Gesell",
+"prov": "Buenos Aires",
+"lat": -37.2632,
+"lon": -56.9746,
+"mira": 120,
+"reparado": false
+},
+{
+"id": "villa-del-mar-buenos-aires",
+"nombre": "Villa del Mar",
+"prov": "Buenos Aires",
+"lat": -38.8544,
+"lon": -62.1165,
+"mira": 226,
+"reparado": true
+},
+{
+"id": "bahia-bustamante-chubut",
+"nombre": "Bahía Bustamante",
+"prov": "Chubut",
+"lat": -45.1283,
+"lon": -66.5366,
+"mira": 133,
+"reparado": false
+},
+{
+"id": "barrio-caleta-cordova-chubut",
+"nombre": "Barrio Caleta Córdova",
+"prov": "Chubut",
+"lat": -45.7488,
+"lon": -67.3788,
+"mira": 108,
+"reparado": false
+},
+{
+"id": "caleta-olivares-chubut",
+"nombre": "Caleta Olivares",
+"prov": "Chubut",
+"lat": -45.7752,
+"lon": -67.3889,
+"mira": 104,
+"reparado": false
+},
+{
+"id": "camarones-chubut",
+"nombre": "Camarones",
+"prov": "Chubut",
+"lat": -44.7985,
+"lon": -65.7103,
+"mira": 90,
+"reparado": false
+},
+{
+"id": "comodoro-rivadavia-chubut",
+"nombre": "Comodoro Rivadavia",
+"prov": "Chubut",
+"lat": -45.8626,
+"lon": -67.494,
+"mira": 101,
+"reparado": false
+},
+{
+"id": "playa-magagna-chubut",
+"nombre": "Playa Magagna",
+"prov": "Chubut",
+"lat": -43.382,
+"lon": -65.0455,
+"mira": 124,
+"reparado": false
+},
+{
+"id": "playa-union-chubut",
+"nombre": "Playa Unión",
+"prov": "Chubut",
+"lat": -43.3217,
+"lon": -65.0479,
+"mira": 115,
+"reparado": false
+},
+{
+"id": "puerto-madryn-chubut",
+"nombre": "Puerto Madryn",
+"prov": "Chubut",
+"lat": -42.7673,
+"lon": -65.0367,
+"mira": 102,
+"reparado": true
+},
+{
+"id": "puerto-piramides-chubut",
+"nombre": "Puerto Pirámides",
+"prov": "Chubut",
+"lat": -42.5721,
+"lon": -64.2842,
+"mira": 178,
+"reparado": true
+},
+{
+"id": "quintas-el-mirador-chubut",
+"nombre": "Quintas El Mirador",
+"prov": "Chubut",
+"lat": -42.814,
+"lon": -65.0395,
+"mira": 48,
+"reparado": true
+},
+{
+"id": "rawson-chubut",
+"nombre": "Rawson",
+"prov": "Chubut",
+"lat": -43.3052,
+"lon": -65.1037,
+"mira": 102,
+"reparado": false
+},
+{
+"id": "bahia-creek-rio-negro",
+"nombre": "Bahía Creek",
+"prov": "Río Negro",
+"lat": -41.0832,
+"lon": -63.9326,
+"mira": 188,
+"reparado": false
+},
+{
+"id": "el-empalme-rio-negro",
+"nombre": "El Empalme",
+"prov": "Río Negro",
+"lat": -40.7116,
+"lon": -65.0037,
+"mira": 101,
+"reparado": true
+},
+{
+"id": "el-juncal-rio-negro",
+"nombre": "El Juncal",
+"prov": "Río Negro",
+"lat": -40.8074,
+"lon": -63.1233,
+"mira": null,
+"reparado": true
+},
+{
+"id": "la-loberia-rio-negro",
+"nombre": "La Lobería",
+"prov": "Río Negro",
+"lat": -41.1527,
+"lon": -63.1254,
+"mira": 154,
+"reparado": false
+},
+{
+"id": "las-grutas-rio-negro",
+"nombre": "Las Grutas",
+"prov": "Río Negro",
+"lat": -40.8091,
+"lon": -65.0881,
+"mira": 136,
+"reparado": false
+},
+{
+"id": "loteo-costa-de-rio-rio-negro",
+"nombre": "Loteo Costa de Río",
+"prov": "Río Negro",
+"lat": -40.8698,
+"lon": -62.9204,
+"mira": null,
+"reparado": true
+},
+{
+"id": "playas-doradas-rio-negro",
+"nombre": "Playas Doradas",
+"prov": "Río Negro",
+"lat": -41.6311,
+"lon": -65.0266,
+"mira": 94,
+"reparado": false
+},
+{
+"id": "pozo-salado-rio-negro",
+"nombre": "Pozo Salado",
+"prov": "Río Negro",
+"lat": -41.0127,
+"lon": -64.1625,
+"mira": 157,
+"reparado": false
+},
+{
+"id": "puerto-san-antonio-este-rio-negro",
+"nombre": "Puerto San Antonio Este",
+"prov": "Río Negro",
+"lat": -40.8043,
+"lon": -64.8804,
+"mira": 144,
+"reparado": false
+},
+{
+"id": "punta-colorada-rio-negro",
+"nombre": "Punta Colorada",
+"prov": "Río Negro",
+"lat": -41.6944,
+"lon": -65.0292,
+"mira": 85,
+"reparado": false
+},
+{
+"id": "saco-viejo-rio-negro",
+"nombre": "Saco Viejo",
+"prov": "Río Negro",
+"lat": -40.8152,
+"lon": -64.7574,
+"mira": 146,
+"reparado": false
+},
+{
+"id": "san-antonio-oeste-rio-negro",
+"nombre": "San Antonio Oeste",
+"prov": "Río Negro",
+"lat": -40.7301,
+"lon": -64.939,
+"mira": 177,
+"reparado": true
+},
+{
+"id": "viedma-rio-negro",
+"nombre": "Viedma",
+"prov": "Río Negro",
+"lat": -40.8084,
+"lon": -62.9949,
+"mira": null,
+"reparado": true
+},
+{
+"id": "caleta-olivia-santa-cruz",
+"nombre": "Caleta Olivia",
+"prov": "Santa Cruz",
+"lat": -46.4479,
+"lon": -67.5227,
+"mira": 78,
+"reparado": false
+},
+{
+"id": "puerto-deseado-santa-cruz",
+"nombre": "Puerto Deseado",
+"prov": "Santa Cruz",
+"lat": -47.7517,
+"lon": -65.9009,
+"mira": 120,
+"reparado": false
+},
+{
+"id": "puerto-san-julian-santa-cruz",
+"nombre": "Puerto San Julián",
+"prov": "Santa Cruz",
+"lat": -49.3141,
+"lon": -67.7197,
+"mira": 63,
+"reparado": true
+},
+{
+"id": "rio-grande-tierra-del-fuego-antartida-e-islas-del-atlantico-sur",
+"nombre": "Río Grande",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"lat": -53.7863,
+"lon": -67.6963,
+"mira": 50,
+"reparado": false
+},
+{
+"id": "ushuaia-tierra-del-fuego-antartida-e-islas-del-atlantico-sur",
+"nombre": "Ushuaia",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"lat": -54.8074,
+"lon": -68.3038,
+"mira": 134,
+"reparado": true
+}
+]
