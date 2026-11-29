@@ -1,0 +1,3382 @@
+[
+{
+"id": "esp-1928",
+"nombre": "Laguna Mar Chiquita (Mar de Ansenuza)",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -30.55,
+"lon": -62.6288,
+"km2": 6187.5,
+"cerca": "Miramar"
+},
+{
+"id": "esp-111",
+"nombre": "Lago Argentino",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -50.2417,
+"lon": -72.6592,
+"km2": 1426.7,
+"cerca": "El Calafate"
+},
+{
+"id": "esp-281",
+"nombre": "Lago Viedma",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -49.6242,
+"lon": -72.495,
+"km2": 1164.3,
+"cerca": "El Chaltén"
+},
+{
+"id": "esp-121",
+"nombre": "Lago Buenos Aires",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -46.4773,
+"lon": -71.4649,
+"km2": 842.6,
+"cerca": "Los Antiguos"
+},
+{
+"id": "esp-2545",
+"nombre": "Embalse Ezequiel Ramos Mexía",
+"prov": "Neuquén",
+"tipo_agua": "embalse",
+"lat": -39.407,
+"lon": -68.8651,
+"km2": 786.4,
+"cerca": "Villa El Chocón"
+},
+{
+"id": "esp-221",
+"nombre": "Lago Nahuel Huapi",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.8543,
+"lon": -71.6163,
+"km2": 544.6,
+"cerca": "Villa La Angostura"
+},
+{
+"id": "esp-163",
+"nombre": "Lago Fagnano",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "lago",
+"lat": -54.5649,
+"lon": -67.8963,
+"km2": 537.8,
+"cerca": "Laguna Escondida"
+},
+{
+"id": "esp-262",
+"nombre": "Lago San Martín",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -48.9781,
+"lon": -72.4348,
+"km2": 534.6,
+"cerca": "El Chaltén"
+},
+{
+"id": "esp-220",
+"nombre": "Lago Musters",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -45.4148,
+"lon": -69.1977,
+"km2": 426.9,
+"cerca": "Sarmiento"
+},
+{
+"id": "esp-2557",
+"nombre": "Embalse Los Barreales",
+"prov": "Neuquén",
+"tipo_agua": "embalse",
+"lat": -38.5453,
+"lon": -68.8189,
+"km2": 407.0,
+"cerca": "Añelo"
+},
+{
+"id": "esp-126",
+"nombre": "Lago Cardiel",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -48.9175,
+"lon": -71.2148,
+"km2": 357.6,
+"cerca": "Gobernador Gregores"
+},
+{
+"id": "esp-1414",
+"nombre": "Laguna La Amarga",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -38.2133,
+"lon": -66.0876,
+"km2": 289.7,
+"cerca": "Puelches"
+},
+{
+"id": "esp-2533",
+"nombre": "Embalse Casa de Piedra",
+"prov": "La Pampa",
+"tipo_agua": "embalse",
+"lat": -38.224,
+"lon": -67.4069,
+"km2": 258.7,
+"cerca": "Casa de Piedra"
+},
+{
+"id": "esp-1036",
+"nombre": "Laguna El Capón o San Pedro",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -31.3815,
+"lon": -60.4888,
+"km2": 216.3,
+"cerca": "Los Zapallos"
+},
+{
+"id": "esp-2571",
+"nombre": "Embalse Río Hondo",
+"prov": "Santiago del Estero",
+"tipo_agua": "embalse",
+"lat": -27.5434,
+"lon": -64.9874,
+"km2": 211.6,
+"cerca": "La Nueva Donosa"
+},
+{
+"id": "esp-2567",
+"nombre": "Embalse Piedra del Águila",
+"prov": "Río Negro",
+"tipo_agua": "embalse",
+"lat": -40.4633,
+"lon": -70.2064,
+"km2": 210.8,
+"cerca": "Pilquiniyeu del Limay"
+},
+{
+"id": "esp-608",
+"nombre": "Laguna Coronda",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -32.062,
+"lon": -60.8576,
+"km2": 203.8,
+"cerca": "Barrio El Pacaá - Barrio Comipini"
+},
+{
+"id": "esp-2562",
+"nombre": "Embalse Mari Menuco",
+"prov": "Neuquén",
+"tipo_agua": "embalse",
+"lat": -38.5981,
+"lon": -68.574,
+"km2": 167.8,
+"cerca": "Mari Menuco"
+},
+{
+"id": "esp-151",
+"nombre": "Lago Epecuén",
+"prov": "Buenos Aires",
+"tipo_agua": "lago",
+"lat": -37.129,
+"lon": -62.8644,
+"km2": 159.9,
+"cerca": "Carhué"
+},
+{
+"id": "esp-892",
+"nombre": "Laguna del Monte",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.9845,
+"lon": -62.4665,
+"km2": 158.7,
+"cerca": "Guaminí"
+},
+{
+"id": "esp-1602",
+"nombre": "Laguna La Picasa",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -34.3265,
+"lon": -62.2459,
+"km2": 150.0,
+"cerca": "Aarón Castellanos"
+},
+{
+"id": "esp-247",
+"nombre": "Lago Pueyrredón",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.3566,
+"lon": -71.9307,
+"km2": 124.7,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-1287",
+"nombre": "Laguna Gran Laguna Salada",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.3632,
+"lon": -67.4455,
+"km2": 120.3,
+"cerca": "Las Plumas"
+},
+{
+"id": "esp-239",
+"nombre": "Lago Pellegrini",
+"prov": "Río Negro",
+"tipo_agua": "lago",
+"lat": -38.7155,
+"lon": -67.9711,
+"km2": 117.6,
+"cerca": "Península Ruca Co"
+},
+{
+"id": "esp-587",
+"nombre": "Laguna Colorada Grande",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -38.2484,
+"lon": -63.8356,
+"km2": 111.5,
+"cerca": "General San Martín"
+},
+{
+"id": "esp-2283",
+"nombre": "Laguna Setubal o de Guadalupe",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -31.5626,
+"lon": -60.595,
+"km2": 109.8,
+"cerca": "Paraje La Costa"
+},
+{
+"id": "esp-1500",
+"nombre": "Laguna La Dulce",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -38.0511,
+"lon": -65.9863,
+"km2": 108.1,
+"cerca": "Puelches"
+},
+{
+"id": "esp-770",
+"nombre": "Laguna de Pozuelos",
+"prov": "Jujuy",
+"tipo_agua": "laguna",
+"lat": -22.3538,
+"lon": -66.0021,
+"km2": 108.1,
+"cerca": "Rinconada"
+},
+{
+"id": "esp-1834",
+"nombre": "Laguna Llancanelo",
+"prov": "Mendoza",
+"tipo_agua": "laguna",
+"lat": -35.5832,
+"lon": -69.1553,
+"km2": 107.1,
+"cerca": "Malargüe"
+},
+{
+"id": "esp-1442",
+"nombre": "Laguna La Blanca Grande",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -38.4401,
+"lon": -63.8913,
+"km2": 106.6,
+"cerca": "Jacinto Aráuz"
+},
+{
+"id": "esp-2056",
+"nombre": "Laguna Pargandi",
+"prov": "Formosa",
+"tipo_agua": "laguna",
+"lat": -25.1333,
+"lon": -59.3117,
+"km2": 106.6,
+"cerca": "El Recreo"
+},
+{
+"id": "esp-1951",
+"nombre": "Laguna Melincué",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -33.7131,
+"lon": -61.4682,
+"km2": 103.8,
+"cerca": "Melincué"
+},
+{
+"id": "esp-651",
+"nombre": "Laguna de Guayatayoc",
+"prov": "Jujuy",
+"tipo_agua": "laguna",
+"lat": -23.2872,
+"lon": -65.9028,
+"km2": 99.8,
+"cerca": "San Francisco de Alfarcito"
+},
+{
+"id": "esp-267",
+"nombre": "Lago Strobel",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -48.4327,
+"lon": -71.1903,
+"km2": 99.5,
+"cerca": "Gobernador Gregores"
+},
+{
+"id": "esp-2578",
+"nombre": "Lago Amutui Quimei",
+"prov": "Chubut",
+"tipo_agua": "embalse",
+"lat": -43.029,
+"lon": -71.8203,
+"km2": 98.0,
+"cerca": "Villa Futalaufquen"
+},
+{
+"id": "esp-178",
+"nombre": "Lago General Vintter o General Paz",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -43.9312,
+"lon": -71.5347,
+"km2": 96.1,
+"cerca": "Río Pico"
+},
+{
+"id": "esp-2543",
+"nombre": "Embalse El Nihuil",
+"prov": "Mendoza",
+"tipo_agua": "embalse",
+"lat": -35.0637,
+"lon": -68.76,
+"km2": 95.5,
+"cerca": "El Nihuil"
+},
+{
+"id": "esp-754",
+"nombre": "Laguna de Luna",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.0898,
+"lon": -56.786,
+"km2": 86.4,
+"cerca": "Villa Olivari"
+},
+{
+"id": "esp-1804",
+"nombre": "Laguna Las Tunas Grandes",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.9755,
+"lon": -62.4229,
+"km2": 86.0,
+"cerca": "Berutti"
+},
+{
+"id": "esp-169",
+"nombre": "Lago Fontana",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -44.9215,
+"lon": -71.4959,
+"km2": 84.4,
+"cerca": "Alto Río Senguer"
+},
+{
+"id": "esp-189",
+"nombre": "Lago Huechulafquen",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -39.773,
+"lon": -71.3521,
+"km2": 84.3,
+"cerca": "Junín de los Andes"
+},
+{
+"id": "esp-2532",
+"nombre": "Embalse Cabra Corral",
+"prov": "Salta",
+"tipo_agua": "embalse",
+"lat": -25.2963,
+"lon": -65.4155,
+"km2": 80.3,
+"cerca": "Coronel Moldes"
+},
+{
+"id": "esp-1136",
+"nombre": "Laguna El Pescado",
+"prov": "Entre Ríos",
+"tipo_agua": "laguna",
+"lat": -32.6924,
+"lon": -60.1177,
+"km2": 80.3,
+"cerca": "Victoria"
+},
+{
+"id": "esp-2575",
+"nombre": "Embalse Urugua-í",
+"prov": "Misiones",
+"tipo_agua": "embalse",
+"lat": -25.882,
+"lon": -54.4632,
+"km2": 80.3,
+"cerca": "Villa Cooperativa"
+},
+{
+"id": "esp-307",
+"nombre": "Laguna Alsina",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.852,
+"lon": -62.0933,
+"km2": 80.2,
+"cerca": "Laguna Alsina"
+},
+{
+"id": "esp-2581",
+"nombre": "Piedra del Águila",
+"prov": "Río Negro",
+"tipo_agua": "embalse",
+"lat": -40.4944,
+"lon": -70.6295,
+"km2": 80.0,
+"cerca": "Pilquiniyeu del Limay"
+},
+{
+"id": "esp-275",
+"nombre": "Lago Traful",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.6305,
+"lon": -71.4152,
+"km2": 77.7,
+"cerca": "Villa Traful"
+},
+{
+"id": "esp-980",
+"nombre": "Laguna del Venado",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.0276,
+"lon": -62.6518,
+"km2": 76.9,
+"cerca": "Arroyo Venado"
+},
+{
+"id": "esp-196",
+"nombre": "Lago La Plata",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -44.8592,
+"lon": -71.8201,
+"km2": 72.7,
+"cerca": "Doctor Oscar Atilio Viglione (Frontera de Río Pico)"
+},
+{
+"id": "esp-1927",
+"nombre": "Laguna Mar Chiquita",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.4351,
+"lon": -61.1849,
+"km2": 71.7,
+"cerca": "Agustina"
+},
+{
+"id": "esp-1288",
+"nombre": "Laguna Grande",
+"prov": "Entre Ríos",
+"tipo_agua": "laguna",
+"lat": -32.5721,
+"lon": -60.4041,
+"km2": 71.2,
+"cerca": "Victoria"
+},
+{
+"id": "esp-911",
+"nombre": "Laguna del Palmar",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -29.6115,
+"lon": -60.7101,
+"km2": 66.7,
+"cerca": "La Gallareta"
+},
+{
+"id": "esp-179",
+"nombre": "Lago Ghío",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.2884,
+"lon": -71.5303,
+"km2": 65.2,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-498",
+"nombre": "Laguna Carri Laufquen Grande",
+"prov": "Río Negro",
+"tipo_agua": "laguna",
+"lat": -41.1159,
+"lon": -69.4594,
+"km2": 64.4,
+"cerca": "Ingeniero Jacobacci"
+},
+{
+"id": "esp-648",
+"nombre": "Laguna de Gómez",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.6367,
+"lon": -61.1144,
+"km2": 61.8,
+"cerca": "Saforcada"
+},
+{
+"id": "esp-2530",
+"nombre": "Embalse Alicurá",
+"prov": "Río Negro",
+"tipo_agua": "embalse",
+"lat": -40.6107,
+"lon": -70.8707,
+"km2": 61.8,
+"cerca": "Villa Llanquín"
+},
+{
+"id": "esp-104",
+"nombre": "Lago Aluminé",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -38.9215,
+"lon": -71.1265,
+"km2": 58.4,
+"cerca": "Villa Pehuenia"
+},
+{
+"id": "esp-214",
+"nombre": "Lago Menéndez",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.6912,
+"lon": -71.8624,
+"km2": 58.1,
+"cerca": "Villa Futalaufquen"
+},
+{
+"id": "esp-1117",
+"nombre": "Laguna El Mojón Colorado",
+"prov": "Santiago del Estero",
+"tipo_agua": "laguna",
+"lat": -29.7054,
+"lon": -62.2869,
+"km2": 57.9,
+"cerca": "Palo Negro"
+},
+{
+"id": "esp-1377",
+"nombre": "Laguna Iberá",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.506,
+"lon": -57.1555,
+"km2": 57.1,
+"cerca": "Colonia Carlos Pellegrini"
+},
+{
+"id": "esp-527",
+"nombre": "Laguna Chasicó",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.6201,
+"lon": -63.0765,
+"km2": 55.9,
+"cerca": "Juan Cousté"
+},
+{
+"id": "esp-2335",
+"nombre": "Laguna Tigre Muerto",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -33.8232,
+"lon": -64.1508,
+"km2": 53.0,
+"cerca": "La Cautiva"
+},
+{
+"id": "esp-198",
+"nombre": "Lago Lácar",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.1626,
+"lon": -71.4365,
+"km2": 52.9,
+"cerca": "San Martín de los Andes"
+},
+{
+"id": "esp-555",
+"nombre": "Laguna Cochicó",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.9191,
+"lon": -62.3045,
+"km2": 49.5,
+"cerca": "Laguna Alsina"
+},
+{
+"id": "esp-625",
+"nombre": "Laguna Curicó",
+"prov": "Río Negro",
+"tipo_agua": "laguna",
+"lat": -40.6211,
+"lon": -65.9257,
+"km2": 48.9,
+"cerca": "Valcheta"
+},
+{
+"id": "esp-287",
+"nombre": "Lago Yehuin",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "lago",
+"lat": -54.4118,
+"lon": -67.7153,
+"km2": 48.8,
+"cerca": "Laguna Escondida"
+},
+{
+"id": "esp-1645",
+"nombre": "Laguna La Salada Grande",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.9056,
+"lon": -56.9663,
+"km2": 48.8,
+"cerca": "Barrio Kennedy"
+},
+{
+"id": "esp-251",
+"nombre": "Lago Quiroga",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -48.417,
+"lon": -71.551,
+"km2": 47.3,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-246",
+"nombre": "Lago Puelo",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.151,
+"lon": -71.6498,
+"km2": 47.0,
+"cerca": "Lago Puelo"
+},
+{
+"id": "esp-2572",
+"nombre": "Embalse Río Tercero/ Ministro Pistarini",
+"prov": "Córdoba",
+"tipo_agua": "embalse",
+"lat": -32.2085,
+"lon": -64.4698,
+"km2": 46.9,
+"cerca": "Villa Rumipal"
+},
+{
+"id": "esp-1157",
+"nombre": "Laguna El Rodeo",
+"prov": "Entre Ríos",
+"tipo_agua": "laguna",
+"lat": -32.818,
+"lon": -60.0969,
+"km2": 46.6,
+"cerca": "Victoria"
+},
+{
+"id": "esp-1926",
+"nombre": "Laguna Mar Chiquita",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.6396,
+"lon": -57.3846,
+"km2": 45.5,
+"cerca": "Mar Chiquita"
+},
+{
+"id": "esp-2546",
+"nombre": "Embalse Florentino Ameghino",
+"prov": "Chubut",
+"tipo_agua": "embalse",
+"lat": -43.8346,
+"lon": -66.5227,
+"km2": 45.3,
+"cerca": "Dique Florentino Ameghino"
+},
+{
+"id": "esp-1560",
+"nombre": "Laguna La Loca",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -28.7792,
+"lon": -60.2978,
+"km2": 43.9,
+"cerca": "Kilómetro 115"
+},
+{
+"id": "esp-117",
+"nombre": "Lago Belgrano",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.8438,
+"lon": -72.1429,
+"km2": 43.0,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-2531",
+"nombre": "Embalse Arroyito",
+"prov": "Neuquén",
+"tipo_agua": "embalse",
+"lat": -39.1689,
+"lon": -68.6426,
+"km2": 42.3,
+"cerca": "Arroyito"
+},
+{
+"id": "esp-222",
+"nombre": "Lago Nansen",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.9788,
+"lon": -72.3532,
+"km2": 42.3,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-160",
+"nombre": "Lago Espejo",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.6038,
+"lon": -71.76,
+"km2": 41.9,
+"cerca": "Villa La Angostura"
+},
+{
+"id": "esp-175",
+"nombre": "Lago Futalaufquen",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.8284,
+"lon": -71.675,
+"km2": 41.4,
+"cerca": "Villa Futalaufquen"
+},
+{
+"id": "esp-2416",
+"nombre": "Laguna Verde",
+"prov": "Catamarca",
+"tipo_agua": "laguna",
+"lat": -27.6083,
+"lon": -68.5909,
+"km2": 40.9,
+"cerca": "Palo Blanco"
+},
+{
+"id": "esp-245",
+"nombre": "Lago Posadas",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.4945,
+"lon": -71.832,
+"km2": 40.7,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-1247",
+"nombre": "Laguna Fernández",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.6079,
+"lon": -57.5437,
+"km2": 39.8,
+"cerca": "Colonia Carlos Pellegrini"
+},
+{
+"id": "esp-1977",
+"nombre": "Laguna Morón",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.0148,
+"lon": -61.1633,
+"km2": 39.7,
+"cerca": "La Delfina"
+},
+{
+"id": "esp-2378",
+"nombre": "Laguna Urre Lauquen",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -38.0835,
+"lon": -65.8144,
+"km2": 39.5,
+"cerca": "Puelches"
+},
+{
+"id": "esp-212",
+"nombre": "Lago Mascardi",
+"prov": "Río Negro",
+"tipo_agua": "lago",
+"lat": -41.3461,
+"lon": -71.5478,
+"km2": 38.6,
+"cerca": "Villa Mascardi"
+},
+{
+"id": "esp-877",
+"nombre": "Laguna del Maestro",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.2481,
+"lon": -57.3004,
+"km2": 38.5,
+"cerca": "Mar Azul"
+},
+{
+"id": "esp-260",
+"nombre": "Lago Salitroso o Sucio",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.5001,
+"lon": -71.6132,
+"km2": 37.4,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-204",
+"nombre": "Lago Lolog",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.0364,
+"lon": -71.3976,
+"km2": 36.8,
+"cerca": "San Martín de los Andes"
+},
+{
+"id": "esp-559",
+"nombre": "Laguna Colorada",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.824,
+"lon": -68.2737,
+"km2": 35.7,
+"cerca": "Buen Pasto"
+},
+{
+"id": "esp-1431",
+"nombre": "Laguna La Blanca",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -30.2277,
+"lon": -60.6206,
+"km2": 35.3,
+"cerca": "La Penca y Caraguatá"
+},
+{
+"id": "esp-707",
+"nombre": "Laguna de Leyes",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -31.4692,
+"lon": -60.5796,
+"km2": 33.4,
+"cerca": "Paraje La Costa"
+},
+{
+"id": "esp-1635",
+"nombre": "Laguna La Salada",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.3173,
+"lon": -59.3715,
+"km2": 32.9,
+"cerca": "Roque Pérez"
+},
+{
+"id": "esp-2564",
+"nombre": "Embalse Paso de las Piedras",
+"prov": "Buenos Aires",
+"tipo_agua": "embalse",
+"lat": -38.3893,
+"lon": -61.742,
+"km2": 32.8,
+"cerca": "Lartigau"
+},
+{
+"id": "esp-663",
+"nombre": "Laguna de la Cueva del Tigre o de las Pencas",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -29.4184,
+"lon": -60.5879,
+"km2": 32.1,
+"cerca": "Pueblo Santa Lucía"
+},
+{
+"id": "esp-432",
+"nombre": "Laguna Brava",
+"prov": "La Rioja",
+"tipo_agua": "laguna",
+"lat": -28.331,
+"lon": -68.8596,
+"km2": 31.9,
+"cerca": "Jagüé"
+},
+{
+"id": "esp-2387",
+"nombre": "Laguna Valterio",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -30.147,
+"lon": -62.767,
+"km2": 30.1,
+"cerca": "La Rinconada"
+},
+{
+"id": "esp-1860",
+"nombre": "Laguna Los Chilenos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.8808,
+"lon": -62.5926,
+"km2": 30.1,
+"cerca": "Goyena"
+},
+{
+"id": "esp-271",
+"nombre": "Lago Tar",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -49.2282,
+"lon": -72.0172,
+"km2": 30.0,
+"cerca": "Tres Lagos"
+},
+{
+"id": "esp-526",
+"nombre": "Laguna Chascomús",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.5913,
+"lon": -58.0293,
+"km2": 29.8,
+"cerca": "Chascomús"
+},
+{
+"id": "esp-789",
+"nombre": "Laguna de Vilama",
+"prov": "Jujuy",
+"tipo_agua": "laguna",
+"lat": -22.5849,
+"lon": -66.9122,
+"km2": 29.4,
+"cerca": "Lagunillas de Farallón"
+},
+{
+"id": "esp-2544",
+"nombre": "Embalse El Tunal",
+"prov": "Salta",
+"tipo_agua": "embalse",
+"lat": -25.2476,
+"lon": -64.5183,
+"km2": 29.0,
+"cerca": "El Tunal"
+},
+{
+"id": "esp-277",
+"nombre": "Lago Tromen",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -39.5261,
+"lon": -71.4476,
+"km2": 28.3,
+"cerca": "Aluminé"
+},
+{
+"id": "esp-119",
+"nombre": "Lago Blanco",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -45.8879,
+"lon": -71.2236,
+"km2": 27.6,
+"cerca": "Lago Blanco"
+},
+{
+"id": "esp-2364",
+"nombre": "Laguna Trin",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.6755,
+"lon": -57.8392,
+"km2": 27.5,
+"cerca": "Concepción"
+},
+{
+"id": "esp-2255",
+"nombre": "Laguna Santana",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -33.7089,
+"lon": -63.2523,
+"km2": 27.3,
+"cerca": "Assunta"
+},
+{
+"id": "esp-1319",
+"nombre": "Laguna Grande o Madre e Hija",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -47.7289,
+"lon": -68.0489,
+"km2": 27.2,
+"cerca": "Jaramillo"
+},
+{
+"id": "esp-1452",
+"nombre": "Laguna La Brava",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -33.5275,
+"lon": -63.1102,
+"km2": 27.0,
+"cerca": "San Severo"
+},
+{
+"id": "esp-2048",
+"nombre": "Laguna Palos Negros",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -30.0893,
+"lon": -61.3389,
+"km2": 26.4,
+"cerca": "Huanqueros"
+},
+{
+"id": "esp-1384",
+"nombre": "Laguna Inchauspe",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.7955,
+"lon": -61.9226,
+"km2": 26.4,
+"cerca": "La Larga"
+},
+{
+"id": "esp-250",
+"nombre": "Lago Quillén",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -39.4114,
+"lon": -71.3145,
+"km2": 26.1,
+"cerca": "Aluminé"
+},
+{
+"id": "esp-1240",
+"nombre": "Laguna Esquivel",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.7867,
+"lon": -58.2291,
+"km2": 26.0,
+"cerca": "Villanueva"
+},
+{
+"id": "esp-629",
+"nombre": "Laguna de Agnia",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -43.8118,
+"lon": -69.6884,
+"km2": 25.6,
+"cerca": "Paso de Indios"
+},
+{
+"id": "esp-453",
+"nombre": "Laguna Calchaquí o Las Aves",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -29.8162,
+"lon": -60.5571,
+"km2": 25.2,
+"cerca": "Calchaquí"
+},
+{
+"id": "esp-460",
+"nombre": "Laguna Callaqueo",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.5567,
+"lon": -63.4774,
+"km2": 25.1,
+"cerca": "Juan Cousté"
+},
+{
+"id": "esp-2166",
+"nombre": "Laguna Rodríguez",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.2124,
+"lon": -60.4917,
+"km2": 24.8,
+"cerca": "Espigas"
+},
+{
+"id": "esp-1318",
+"nombre": "Laguna Grande o Guadal Grande",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.7326,
+"lon": -68.6621,
+"km2": 24.4,
+"cerca": "Buen Pasto"
+},
+{
+"id": "esp-1950",
+"nombre": "Laguna Medina",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.5949,
+"lon": -57.7582,
+"km2": 23.7,
+"cerca": "Concepción"
+},
+{
+"id": "esp-2388",
+"nombre": "Laguna Varvarco Campos",
+"prov": "Neuquén",
+"tipo_agua": "laguna",
+"lat": -36.3612,
+"lon": -70.6437,
+"km2": 23.5,
+"cerca": "Manzano Amargo"
+},
+{
+"id": "esp-112",
+"nombre": "Lago Asador o Guitarra",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.8626,
+"lon": -71.4702,
+"km2": 23.4,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-255",
+"nombre": "Lago Rivadavia",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.6108,
+"lon": -71.6665,
+"km2": 22.9,
+"cerca": "Cholila"
+},
+{
+"id": "esp-541",
+"nombre": "Laguna Chis Chis",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.7384,
+"lon": -57.9753,
+"km2": 22.8,
+"cerca": "Villa Parque Girado"
+},
+{
+"id": "esp-937",
+"nombre": "Laguna del Quimilar",
+"prov": "Santiago del Estero",
+"tipo_agua": "laguna",
+"lat": -29.1652,
+"lon": -64.169,
+"km2": 22.4,
+"cerca": "El 49"
+},
+{
+"id": "esp-1458",
+"nombre": "Laguna La Cabral",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -30.1006,
+"lon": -61.2239,
+"km2": 21.8,
+"cerca": "La Cabral"
+},
+{
+"id": "esp-579",
+"nombre": "Laguna Colorada",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.6791,
+"lon": -67.349,
+"km2": 21.4,
+"cerca": "Garayalde"
+},
+{
+"id": "esp-219",
+"nombre": "Lago Moquehue",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -38.9047,
+"lon": -71.2742,
+"km2": 21.3,
+"cerca": "Moquehue"
+},
+{
+"id": "esp-1149",
+"nombre": "Laguna El Potrillo",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.6796,
+"lon": -60.0129,
+"km2": 21.1,
+"cerca": "Lucas Monteverde"
+},
+{
+"id": "esp-1194",
+"nombre": "Laguna El Tobiano",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -28.5279,
+"lon": -60.2251,
+"km2": 20.8,
+"cerca": "Golondrina"
+},
+{
+"id": "esp-2363",
+"nombre": "Laguna Tres Picos",
+"prov": "Río Negro",
+"tipo_agua": "laguna",
+"lat": -40.3774,
+"lon": -66.1728,
+"km2": 20.5,
+"cerca": "Valcheta"
+},
+{
+"id": "esp-135",
+"nombre": "Lago Correntoso",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.7021,
+"lon": -71.6598,
+"km2": 20.1,
+"cerca": "Villa La Angostura"
+},
+{
+"id": "esp-254",
+"nombre": "Lago Río Chico",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -45.5944,
+"lon": -68.5478,
+"km2": 20.0,
+"cerca": "Sarmiento"
+},
+{
+"id": "esp-585",
+"nombre": "Laguna Colorada (ex Payahilé)",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.4942,
+"lon": -68.9958,
+"km2": 19.9,
+"cerca": "Paso de Indios"
+},
+{
+"id": "esp-2044",
+"nombre": "Laguna Palo Pelado",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -28.9046,
+"lon": -60.3246,
+"km2": 19.9,
+"cerca": "Pozo de los Indios"
+},
+{
+"id": "esp-2560",
+"nombre": "Embalse Los Molinos",
+"prov": "Córdoba",
+"tipo_agua": "embalse",
+"lat": -31.8302,
+"lon": -64.537,
+"km2": 19.5,
+"cerca": "Solar de los Molinos"
+},
+{
+"id": "esp-991",
+"nombre": "Laguna Disparo",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.162,
+"lon": -56.8518,
+"km2": 19.4,
+"cerca": "Colonia Carlos Pellegrini"
+},
+{
+"id": "esp-528",
+"nombre": "Laguna Chasilauquén",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.2746,
+"lon": -63.1516,
+"km2": 19.2,
+"cerca": "Delfín Huergo"
+},
+{
+"id": "esp-2566",
+"nombre": "Embalse Pichi Picún Leufú",
+"prov": "Neuquén",
+"tipo_agua": "embalse",
+"lat": -40.1257,
+"lon": -69.9772,
+"km2": 19.0,
+"cerca": "Piedra del Águila"
+},
+{
+"id": "esp-1784",
+"nombre": "Laguna Las Salinas o La Salada",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -33.6697,
+"lon": -63.1328,
+"km2": 19.0,
+"cerca": "Viamonte"
+},
+{
+"id": "esp-385",
+"nombre": "Laguna Beltrán",
+"prov": "Santiago del Estero",
+"tipo_agua": "laguna",
+"lat": -29.8863,
+"lon": -62.2798,
+"km2": 18.6,
+"cerca": "Colonia Alpina"
+},
+{
+"id": "esp-2474",
+"nombre": "Lagunas de los Cachilos",
+"prov": "Santiago del Estero",
+"tipo_agua": "laguna",
+"lat": -28.0611,
+"lon": -61.9733,
+"km2": 18.6,
+"cerca": "El Cuadrado"
+},
+{
+"id": "esp-1133",
+"nombre": "Laguna El Perro Loco",
+"prov": "Santiago del Estero",
+"tipo_agua": "laguna",
+"lat": -27.1861,
+"lon": -63.9555,
+"km2": 18.2,
+"cerca": "Huyamampa"
+},
+{
+"id": "esp-2266",
+"nombre": "Laguna Seca",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.8698,
+"lon": -69.1954,
+"km2": 18.1,
+"cerca": "Buen Pasto"
+},
+{
+"id": "esp-957",
+"nombre": "Laguna del Sello",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -46.9215,
+"lon": -71.3371,
+"km2": 18.1,
+"cerca": "Los Antiguos"
+},
+{
+"id": "esp-1245",
+"nombre": "Laguna Fea",
+"prov": "Neuquén",
+"tipo_agua": "laguna",
+"lat": -36.1733,
+"lon": -70.5307,
+"km2": 18.0,
+"cerca": "Manzano Amargo"
+},
+{
+"id": "esp-970",
+"nombre": "Laguna del Toro",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -29.243,
+"lon": -60.6385,
+"km2": 17.5,
+"cerca": "Pueblo Santa Lucía"
+},
+{
+"id": "esp-771",
+"nombre": "Laguna de Quirno",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -33.9618,
+"lon": -61.4785,
+"km2": 17.2,
+"cerca": "Villa Cañás"
+},
+{
+"id": "esp-152",
+"nombre": "Lago Epuyén",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.1876,
+"lon": -71.5066,
+"km2": 17.1,
+"cerca": "Lago Epuyén"
+},
+{
+"id": "esp-183",
+"nombre": "Lago Gutiérrez",
+"prov": "Río Negro",
+"tipo_agua": "lago",
+"lat": -41.2079,
+"lon": -71.4202,
+"km2": 17.1,
+"cerca": "Villa Catedral"
+},
+{
+"id": "esp-130",
+"nombre": "Lago Cholila",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.4587,
+"lon": -71.6691,
+"km2": 16.9,
+"cerca": "Cholila"
+},
+{
+"id": "esp-837",
+"nombre": "Laguna del Cristal",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -30.031,
+"lon": -60.1047,
+"km2": 16.6,
+"cerca": "Pedro Gómez Cello"
+},
+{
+"id": "esp-1404",
+"nombre": "Laguna Kule Huincul",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.7962,
+"lon": -57.7736,
+"km2": 16.4,
+"cerca": "Maipú"
+},
+{
+"id": "esp-2054",
+"nombre": "Laguna Paraná",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.292,
+"lon": -57.4619,
+"km2": 16.4,
+"cerca": "San Miguel"
+},
+{
+"id": "esp-2249",
+"nombre": "Laguna Santa Eloisa",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.4535,
+"lon": -61.9323,
+"km2": 16.4,
+"cerca": "Carlos Salas"
+},
+{
+"id": "esp-2009",
+"nombre": "Laguna Ninfa",
+"prov": "Formosa",
+"tipo_agua": "laguna",
+"lat": -26.0673,
+"lon": -58.0487,
+"km2": 16.3,
+"cerca": "Mojón de Fierro"
+},
+{
+"id": "esp-2292",
+"nombre": "Laguna Sirven",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -46.8743,
+"lon": -68.8816,
+"km2": 16.2,
+"cerca": "Las Heras"
+},
+{
+"id": "esp-584",
+"nombre": "Laguna Colorada",
+"prov": "Santiago del Estero",
+"tipo_agua": "laguna",
+"lat": -27.2848,
+"lon": -64.1492,
+"km2": 16.0,
+"cerca": "Huyamampa"
+},
+{
+"id": "esp-1286",
+"nombre": "Laguna Gran Bajo Oriental",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -46.3502,
+"lon": -68.165,
+"km2": 16.0,
+"cerca": "Koluel Kaike"
+},
+{
+"id": "esp-1439",
+"nombre": "Laguna La Blanca",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.6053,
+"lon": -61.8825,
+"km2": 15.8,
+"cerca": "San Esteban"
+},
+{
+"id": "esp-422",
+"nombre": "Laguna Blanca",
+"prov": "Neuquén",
+"tipo_agua": "laguna",
+"lat": -39.0434,
+"lon": -70.3628,
+"km2": 15.7,
+"cerca": "Los Catutos"
+},
+{
+"id": "esp-237",
+"nombre": "Lago Paimún",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -39.7242,
+"lon": -71.5838,
+"km2": 15.6,
+"cerca": "Junín de los Andes"
+},
+{
+"id": "esp-1737",
+"nombre": "Laguna Las Acoralladas",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -33.7918,
+"lon": -63.3522,
+"km2": 15.5,
+"cerca": "Pacheco de Melo"
+},
+{
+"id": "esp-926",
+"nombre": "Laguna del Plata",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -30.1446,
+"lon": -60.1585,
+"km2": 15.5,
+"cerca": "Vera y Pintado"
+},
+{
+"id": "esp-1161",
+"nombre": "Laguna El Salado",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.7204,
+"lon": -61.2333,
+"km2": 15.4,
+"cerca": "Laplacette"
+},
+{
+"id": "esp-268",
+"nombre": "Lago Sulivan",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "lago",
+"lat": -51.8808,
+"lon": -60.1649,
+"km2": 15.3,
+"cerca": "Puerto Argentino"
+},
+{
+"id": "esp-2385",
+"nombre": "Laguna Vallejos",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -27.4066,
+"lon": -58.0486,
+"km2": 15.2,
+"cerca": "Itatí"
+},
+{
+"id": "esp-989",
+"nombre": "Laguna Diamante",
+"prov": "Catamarca",
+"tipo_agua": "laguna",
+"lat": -26.0188,
+"lon": -67.0456,
+"km2": 15.2,
+"cerca": "Antofagasta de la Sierra"
+},
+{
+"id": "esp-1642",
+"nombre": "Laguna La Salada (S)",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.7288,
+"lon": -62.6146,
+"km2": 15.0,
+"cerca": "Santa Eleodora"
+},
+{
+"id": "esp-2439",
+"nombre": "Laguna Vitel",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.5292,
+"lon": -58.1154,
+"km2": 14.9,
+"cerca": "Barrio San Cayetano"
+},
+{
+"id": "esp-2199",
+"nombre": "Laguna Salado",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -28.4874,
+"lon": -58.4731,
+"km2": 14.8,
+"cerca": "Colonia Pando"
+},
+{
+"id": "esp-2034",
+"nombre": "Laguna Palacios",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.7745,
+"lon": -69.2107,
+"km2": 14.6,
+"cerca": "Buen Pasto"
+},
+{
+"id": "esp-1409",
+"nombre": "Laguna La Amarga",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -37.2656,
+"lon": -63.8042,
+"km2": 14.5,
+"cerca": "Alpachiri"
+},
+{
+"id": "esp-899",
+"nombre": "Laguna del Morro Gay",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -51.8185,
+"lon": -71.3438,
+"km2": 14.5,
+"cerca": "El Turbio"
+},
+{
+"id": "esp-2017",
+"nombre": "Laguna Olguín",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.8181,
+"lon": -67.3707,
+"km2": 14.4,
+"cerca": "Garayalde"
+},
+{
+"id": "esp-1620",
+"nombre": "Laguna La Salada",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.7416,
+"lon": -59.549,
+"km2": 14.3,
+"cerca": "Balneario San Cayetano"
+},
+{
+"id": "esp-2235",
+"nombre": "Laguna San Miguel",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.0076,
+"lon": -57.9336,
+"km2": 14.3,
+"cerca": "Centro Guerrero"
+},
+{
+"id": "esp-2036",
+"nombre": "Laguna Palar",
+"prov": "Jujuy",
+"tipo_agua": "laguna",
+"lat": -22.688,
+"lon": -66.7931,
+"km2": 14.3,
+"cerca": "Lagunillas de Farallón"
+},
+{
+"id": "esp-2262",
+"nombre": "Laguna Sauzal",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -32.9742,
+"lon": -60.426,
+"km2": 14.3,
+"cerca": "Pueblo Esther"
+},
+{
+"id": "esp-1413",
+"nombre": "Laguna La Amarga",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -33.2915,
+"lon": -62.5437,
+"km2": 14.1,
+"cerca": "Colonia Barge"
+},
+{
+"id": "esp-234",
+"nombre": "Lago Onelli",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -50.1097,
+"lon": -73.3703,
+"km2": 14.1,
+"cerca": "El Calafate"
+},
+{
+"id": "esp-2541",
+"nombre": "Embalse El Carrizal",
+"prov": "Mendoza",
+"tipo_agua": "embalse",
+"lat": -33.3278,
+"lon": -68.7276,
+"km2": 14.1,
+"cerca": "El Carrizal"
+},
+{
+"id": "esp-122",
+"nombre": "Lago Burmeister",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.9554,
+"lon": -72.2025,
+"km2": 14.0,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-2200",
+"nombre": "Laguna Salale",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.9136,
+"lon": -62.2607,
+"km2": 13.9,
+"cerca": "Porvenir"
+},
+{
+"id": "esp-213",
+"nombre": "Lago Meliquina",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.3586,
+"lon": -71.3019,
+"km2": 13.6,
+"cerca": "Villa Lago Meliquina"
+},
+{
+"id": "esp-988",
+"nombre": "Laguna Diamante",
+"prov": "Mendoza",
+"tipo_agua": "laguna",
+"lat": -34.1638,
+"lon": -69.6942,
+"km2": 13.5,
+"cerca": "Pareditas"
+},
+{
+"id": "esp-2555",
+"nombre": "Embalse Lago San Roque",
+"prov": "Córdoba",
+"tipo_agua": "embalse",
+"lat": -31.3758,
+"lon": -64.4707,
+"km2": 13.3,
+"cerca": "Villa Lago Azul"
+},
+{
+"id": "esp-2220",
+"nombre": "Laguna San Jorge",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.5821,
+"lon": -58.7481,
+"km2": 13.3,
+"cerca": "Zenón Videla Dorna"
+},
+{
+"id": "esp-474",
+"nombre": "Laguna Canaglé",
+"prov": "Formosa",
+"tipo_agua": "laguna",
+"lat": -25.1164,
+"lon": -58.6314,
+"km2": 13.1,
+"cerca": "Tres Lagunas"
+},
+{
+"id": "esp-2568",
+"nombre": "Embalse Potrerillos",
+"prov": "Mendoza",
+"tipo_agua": "embalse",
+"lat": -32.9701,
+"lon": -69.1678,
+"km2": 12.9,
+"cerca": "Potrerillos"
+},
+{
+"id": "esp-653",
+"nombre": "Laguna de Juancho",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.6992,
+"lon": -61.5232,
+"km2": 12.8,
+"cerca": "Villa Lynch Pueyrredón"
+},
+{
+"id": "esp-1727",
+"nombre": "Laguna Larga",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.377,
+"lon": -63.4325,
+"km2": 12.8,
+"cerca": "Villa Iris"
+},
+{
+"id": "esp-1437",
+"nombre": "Laguna La Blanca",
+"prov": "Formosa",
+"tipo_agua": "laguna",
+"lat": -24.016,
+"lon": -60.644,
+"km2": 12.7,
+"cerca": "Fortín Soledad"
+},
+{
+"id": "esp-2534",
+"nombre": "Embalse Cerro Pelado",
+"prov": "Córdoba",
+"tipo_agua": "embalse",
+"lat": -32.2251,
+"lon": -64.6603,
+"km2": 12.7,
+"cerca": "Arroyo San Antonio"
+},
+{
+"id": "esp-1632",
+"nombre": "Laguna La Salada",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -37.096,
+"lon": -65.4749,
+"km2": 12.6,
+"cerca": "Chacharramendi"
+},
+{
+"id": "esp-614",
+"nombre": "Laguna Crespa o Bandera",
+"prov": "Chaco",
+"tipo_agua": "laguna",
+"lat": -26.44,
+"lon": -59.7,
+"km2": 12.4,
+"cerca": "Laguna Limpia"
+},
+{
+"id": "esp-1317",
+"nombre": "Laguna Grande",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "laguna",
+"lat": -53.6346,
+"lon": -68.1517,
+"km2": 12.4,
+"cerca": "Río Grande"
+},
+{
+"id": "esp-2559",
+"nombre": "Embalse Los Figueroa",
+"prov": "Santiago del Estero",
+"tipo_agua": "embalse",
+"lat": -27.0709,
+"lon": -63.6228,
+"km2": 12.3,
+"cerca": "Bandera Bajada"
+},
+{
+"id": "esp-240",
+"nombre": "Lago Perito Moreno",
+"prov": "Río Negro",
+"tipo_agua": "lago",
+"lat": -41.0661,
+"lon": -71.5412,
+"km2": 12.3,
+"cerca": "Villa Llao Llao"
+},
+{
+"id": "esp-1801",
+"nombre": "Laguna Las Tunas",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -33.7283,
+"lon": -62.5373,
+"km2": 11.9,
+"cerca": "Arias"
+},
+{
+"id": "esp-144",
+"nombre": "Lago de Olin",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.6962,
+"lon": -70.6368,
+"km2": 11.9,
+"cerca": "Bajo Caracoles"
+},
+{
+"id": "esp-137",
+"nombre": "Lago Currhué",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -39.8623,
+"lon": -71.4473,
+"km2": 11.7,
+"cerca": "Junín de los Andes"
+},
+{
+"id": "esp-320",
+"nombre": "Laguna Antiqueo",
+"prov": "Chubut",
+"tipo_agua": "laguna",
+"lat": -44.6924,
+"lon": -68.9364,
+"km2": 11.7,
+"cerca": "Buen Pasto"
+},
+{
+"id": "esp-2061",
+"nombre": "Laguna Pasto Ventura",
+"prov": "Catamarca",
+"tipo_agua": "laguna",
+"lat": -26.7468,
+"lon": -67.1597,
+"km2": 11.6,
+"cerca": "El Peñón"
+},
+{
+"id": "esp-410",
+"nombre": "Laguna Blanca",
+"prov": "Catamarca",
+"tipo_agua": "laguna",
+"lat": -26.6346,
+"lon": -66.918,
+"km2": 11.6,
+"cerca": "El Peñón"
+},
+{
+"id": "esp-164",
+"nombre": "Lago Falkner",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.485,
+"lon": -71.4758,
+"km2": 11.3,
+"cerca": "Villa Traful"
+},
+{
+"id": "esp-1749",
+"nombre": "Laguna Las Encadenadas",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.0423,
+"lon": -62.5025,
+"km2": 11.3,
+"cerca": "Colonia San Martín"
+},
+{
+"id": "esp-1755",
+"nombre": "Laguna Las Flores Grande",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.5768,
+"lon": -59.0345,
+"km2": 11.2,
+"cerca": "Carlos Beguerie"
+},
+{
+"id": "esp-1550",
+"nombre": "Laguna La Leona",
+"prov": "La Pampa",
+"tipo_agua": "laguna",
+"lat": -37.9305,
+"lon": -65.8706,
+"km2": 11.2,
+"cerca": "Puelches"
+},
+{
+"id": "esp-708",
+"nombre": "Laguna de Lincoln",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.8728,
+"lon": -61.6205,
+"km2": 11.2,
+"cerca": "Lincoln"
+},
+{
+"id": "esp-2539",
+"nombre": "Embalse de Ullum",
+"prov": "San Juan",
+"tipo_agua": "embalse",
+"lat": -31.4711,
+"lon": -68.6721,
+"km2": 11.2,
+"cerca": "Villa Ibáñez"
+},
+{
+"id": "esp-1513",
+"nombre": "Laguna La Esperanza",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -51.2177,
+"lon": -72.0251,
+"km2": 11.2,
+"cerca": "Julia Dufour"
+},
+{
+"id": "esp-1759",
+"nombre": "Laguna Las Garzas",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -28.8241,
+"lon": -59.5186,
+"km2": 11.2,
+"cerca": "Las Garzas"
+},
+{
+"id": "esp-1753",
+"nombre": "Laguna Las Encadenadas",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -34.0533,
+"lon": -61.6411,
+"km2": 11.2,
+"cerca": "Villa Cañás"
+},
+{
+"id": "esp-494",
+"nombre": "Laguna Caro",
+"prov": "Catamarca",
+"tipo_agua": "laguna",
+"lat": -25.5593,
+"lon": -67.2893,
+"km2": 11.1,
+"cerca": "Los Nacimientos"
+},
+{
+"id": "esp-1649",
+"nombre": "Laguna La Salina",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -30.2885,
+"lon": -60.2024,
+"km2": 11.1,
+"cerca": "San Martín Norte"
+},
+{
+"id": "esp-1843",
+"nombre": "Laguna Los Altos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.1151,
+"lon": -57.99,
+"km2": 11.1,
+"cerca": "Centro Guerrero"
+},
+{
+"id": "esp-698",
+"nombre": "Laguna de las Perdices",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.4815,
+"lon": -58.8307,
+"km2": 10.8,
+"cerca": "San Miguel del Monte"
+},
+{
+"id": "esp-679",
+"nombre": "Laguna de la Salina o Tres Quebradas",
+"prov": "Catamarca",
+"tipo_agua": "laguna",
+"lat": -27.38,
+"lon": -68.6886,
+"km2": 10.8,
+"cerca": "Palo Blanco"
+},
+{
+"id": "esp-714",
+"nombre": "Laguna de los Aparejos",
+"prov": "Catamarca",
+"tipo_agua": "laguna",
+"lat": -27.6773,
+"lon": -68.4147,
+"km2": 10.8,
+"cerca": "Palo Blanco"
+},
+{
+"id": "esp-2256",
+"nombre": "Laguna Santo Domingo",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.9686,
+"lon": -58.8284,
+"km2": 10.6,
+"cerca": "Coronel Boerr"
+},
+{
+"id": "esp-1741",
+"nombre": "Laguna Las Barrancas",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.8865,
+"lon": -58.0533,
+"km2": 10.4,
+"cerca": "Manuel J. Cobo"
+},
+{
+"id": "esp-1336",
+"nombre": "Laguna Guillermo",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -49.9125,
+"lon": -73.2145,
+"km2": 10.4,
+"cerca": "El Chaltén"
+},
+{
+"id": "esp-2536",
+"nombre": "Embalse Cruz del Eje",
+"prov": "Córdoba",
+"tipo_agua": "embalse",
+"lat": -30.7707,
+"lon": -64.7323,
+"km2": 10.3,
+"cerca": "Cruz del Eje"
+},
+{
+"id": "esp-677",
+"nombre": "Laguna de la Sal",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.2357,
+"lon": -63.0245,
+"km2": 10.2,
+"cerca": "Delfín Huergo"
+},
+{
+"id": "esp-1575",
+"nombre": "Laguna La Media Luna",
+"prov": "Santa Fe",
+"tipo_agua": "laguna",
+"lat": -32.2726,
+"lon": -60.8566,
+"km2": 10.2,
+"cerca": "Balneario Monje"
+},
+{
+"id": "esp-601",
+"nombre": "Laguna Contle",
+"prov": "Corrientes",
+"tipo_agua": "laguna",
+"lat": -27.8454,
+"lon": -56.5286,
+"km2": 10.2,
+"cerca": "Ituzaingó"
+},
+{
+"id": "esp-241",
+"nombre": "Lago Pico Nº 1",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -44.242,
+"lon": -71.5021,
+"km2": 10.1,
+"cerca": "Río Pico"
+},
+{
+"id": "esp-2043",
+"nombre": "Laguna Palo Parado",
+"prov": "Córdoba",
+"tipo_agua": "laguna",
+"lat": -29.3361,
+"lon": -64.3401,
+"km2": 10.1,
+"cerca": "Pozo Nuevo"
+},
+{
+"id": "esp-253",
+"nombre": "Lago Río Bueno",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "lago",
+"lat": -54.6886,
+"lon": -65.8065,
+"km2": 10.1,
+"cerca": "Laguna Escondida"
+},
+{
+"id": "esp-1162",
+"nombre": "Laguna El Salitral",
+"prov": "Santa Cruz",
+"tipo_agua": "laguna",
+"lat": -49.1983,
+"lon": -71.1496,
+"km2": 10.1,
+"cerca": "Tres Lagos"
+},
+{
+"id": "esp-2068",
+"nombre": "Laguna Pay Lauquen",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.6684,
+"lon": -61.2851,
+"km2": 9.8,
+"cerca": "Villa Lynch Pueyrredón"
+},
+{
+"id": "esp-284",
+"nombre": "Lago Volcán",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.7798,
+"lon": -72.2582,
+"km2": 9.8,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-258",
+"nombre": "Lago Rosario",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -43.26,
+"lon": -71.3468,
+"km2": 9.8,
+"cerca": "Lago Rosario"
+},
+{
+"id": "esp-773",
+"nombre": "Laguna de Rocha",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.7746,
+"lon": -61.8987,
+"km2": 9.7,
+"cerca": "Pehuajó"
+},
+{
+"id": "esp-1233",
+"nombre": "Laguna Espadaña",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.7602,
+"lon": -58.3612,
+"km2": 9.6,
+"cerca": "Barrio Río Salado"
+},
+{
+"id": "esp-2451",
+"nombre": "Laguna Yamahuida",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.868,
+"lon": -57.7005,
+"km2": 9.6,
+"cerca": "Maipú"
+},
+{
+"id": "esp-106",
+"nombre": "Lago Amenida",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -49.703,
+"lon": -71.095,
+"km2": 9.5,
+"cerca": "Tres Lagos"
+},
+{
+"id": "esp-1033",
+"nombre": "Laguna El Cajón",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.9142,
+"lon": -61.053,
+"km2": 9.5,
+"cerca": "Faro"
+},
+{
+"id": "esp-102",
+"nombre": "Lago Agrio (Caviahue)",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -37.8778,
+"lon": -71.0268,
+"km2": 9.5,
+"cerca": "Caviahue"
+},
+{
+"id": "esp-1981",
+"nombre": "Laguna Municipal",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.1432,
+"lon": -60.5943,
+"km2": 9.3,
+"cerca": "La Limpia"
+},
+{
+"id": "esp-2450",
+"nombre": "Laguna Yalca",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.5754,
+"lon": -57.9044,
+"km2": 9.2,
+"cerca": "Chascomús"
+},
+{
+"id": "esp-1638",
+"nombre": "Laguna La Salada",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.5735,
+"lon": -63.0963,
+"km2": 9.2,
+"cerca": "Colonia San Miguel Arcángel"
+},
+{
+"id": "esp-2540",
+"nombre": "Embalse El Cadillal",
+"prov": "Tucumán",
+"tipo_agua": "embalse",
+"lat": -26.5977,
+"lon": -65.2175,
+"km2": 9.1,
+"cerca": "El Cadillal"
+},
+{
+"id": "esp-1623",
+"nombre": "Laguna La Salada",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.2658,
+"lon": -59.1511,
+"km2": 9.1,
+"cerca": "Nicanor Olivera"
+},
+{
+"id": "esp-256",
+"nombre": "Lago Roca",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -50.535,
+"lon": -72.8267,
+"km2": 9.0,
+"cerca": "El Calafate"
+},
+{
+"id": "esp-1015",
+"nombre": "Laguna El Aviso",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.0426,
+"lon": -61.3468,
+"km2": 8.9,
+"cerca": "El Triunfo"
+},
+{
+"id": "esp-185",
+"nombre": "Lago Hermoso",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.3512,
+"lon": -71.5348,
+"km2": 8.8,
+"cerca": "Villa Lago Meliquina"
+},
+{
+"id": "esp-1639",
+"nombre": "Laguna La Salada",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.7795,
+"lon": -57.8629,
+"km2": 8.7,
+"cerca": "Manuel J. Cobo"
+},
+{
+"id": "esp-1788",
+"nombre": "Laguna Las Tortugas",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.2463,
+"lon": -58.0338,
+"km2": 8.7,
+"cerca": "Sevigne"
+},
+{
+"id": "esp-2316",
+"nombre": "Laguna Talitas",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.4696,
+"lon": -57.3846,
+"km2": 8.7,
+"cerca": "Coronel Vidal"
+},
+{
+"id": "esp-620",
+"nombre": "Laguna Culú - Culú",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.3294,
+"lon": -58.9754,
+"km2": 8.5,
+"cerca": "Laguna de Lobos"
+},
+{
+"id": "esp-158",
+"nombre": "Lago Escondido",
+"prov": "Río Negro",
+"tipo_agua": "lago",
+"lat": -41.6948,
+"lon": -71.6703,
+"km2": 8.4,
+"cerca": "El Foyel"
+},
+{
+"id": "esp-2570",
+"nombre": "Embalse Punta Negra",
+"prov": "San Juan",
+"tipo_agua": "embalse",
+"lat": -31.516,
+"lon": -68.8598,
+"km2": 8.3,
+"cerca": "Villa Basilio Nievas"
+},
+{
+"id": "esp-1855",
+"nombre": "Laguna Los Cerrillos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.1513,
+"lon": -57.4549,
+"km2": 8.2,
+"cerca": "General Pirán"
+},
+{
+"id": "esp-1165",
+"nombre": "Laguna El Salitral",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.7406,
+"lon": -63.1768,
+"km2": 8.2,
+"cerca": "Juan Cousté"
+},
+{
+"id": "esp-967",
+"nombre": "Laguna del Tordillo",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.4118,
+"lon": -57.5498,
+"km2": 8.2,
+"cerca": "Dolores"
+},
+{
+"id": "esp-200",
+"nombre": "Lago Lezama",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.4495,
+"lon": -71.4789,
+"km2": 8.1,
+"cerca": "Cholila"
+},
+{
+"id": "esp-184",
+"nombre": "Lago Hammond",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "lago",
+"lat": -51.9477,
+"lon": -60.3394,
+"km2": 8.1,
+"cerca": "Puerto Argentino"
+},
+{
+"id": "esp-1850",
+"nombre": "Laguna Los Boleadores",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.5538,
+"lon": -61.9742,
+"km2": 8.1,
+"cerca": "Carlos Salas"
+},
+{
+"id": "esp-2542",
+"nombre": "Embalse El Chañar",
+"prov": "Neuquén",
+"tipo_agua": "embalse",
+"lat": -38.5807,
+"lon": -68.4066,
+"km2": 8.0,
+"cerca": "San Patricio del Chañar"
+},
+{
+"id": "esp-2529",
+"nombre": "Embalse Agua del Toro",
+"prov": "Mendoza",
+"tipo_agua": "embalse",
+"lat": -34.5911,
+"lon": -69.0931,
+"km2": 8.0,
+"cerca": "Los Reyunos"
+},
+{
+"id": "esp-709",
+"nombre": "Laguna de Lobos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.2817,
+"lon": -59.1189,
+"km2": 7.9,
+"cerca": "Laguna de Lobos"
+},
+{
+"id": "esp-464",
+"nombre": "Laguna Camarón Grande",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.0047,
+"lon": -58.2489,
+"km2": 7.8,
+"cerca": "Pila"
+},
+{
+"id": "esp-108",
+"nombre": "Lago Ángel Gallardo",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.8528,
+"lon": -71.7938,
+"km2": 7.7,
+"cerca": "Villa La Angostura"
+},
+{
+"id": "esp-136",
+"nombre": "Lago Coyte",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -45.2639,
+"lon": -71.2162,
+"km2": 7.7,
+"cerca": "Doctor Ricardo Rojas"
+},
+{
+"id": "esp-1480",
+"nombre": "Laguna La Chilca",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.731,
+"lon": -60.2375,
+"km2": 7.6,
+"cerca": "San Enrique"
+},
+{
+"id": "esp-2117",
+"nombre": "Laguna Puán",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.5542,
+"lon": -62.7965,
+"km2": 7.5,
+"cerca": "Puán"
+},
+{
+"id": "esp-211",
+"nombre": "Lago Martín",
+"prov": "Río Negro",
+"tipo_agua": "lago",
+"lat": -41.5104,
+"lon": -71.6671,
+"km2": 7.2,
+"cerca": "Río Villegas"
+},
+{
+"id": "esp-1430",
+"nombre": "Laguna La Blanca",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.8381,
+"lon": -60.8975,
+"km2": 7.1,
+"cerca": "Faro"
+},
+{
+"id": "esp-1787",
+"nombre": "Laguna Las Tejas",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -33.3004,
+"lon": -60.1372,
+"km2": 7.1,
+"cerca": "San Nicolás de los Arroyos"
+},
+{
+"id": "esp-1590",
+"nombre": "Laguna La Pantanosa",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.2938,
+"lon": -61.6743,
+"km2": 7.0,
+"cerca": "Fortín Acha"
+},
+{
+"id": "esp-2561",
+"nombre": "Embalse Los Reyunos",
+"prov": "Mendoza",
+"tipo_agua": "embalse",
+"lat": -34.5934,
+"lon": -68.6791,
+"km2": 7.0,
+"cerca": "Los Reyunos"
+},
+{
+"id": "esp-227",
+"nombre": "Lago Ñorquinco",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -39.1377,
+"lon": -71.2895,
+"km2": 6.9,
+"cerca": "Moquehue"
+},
+{
+"id": "esp-2196",
+"nombre": "Laguna Salada de Juancho",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.7066,
+"lon": -57.5019,
+"km2": 6.9,
+"cerca": "Pipinas"
+},
+{
+"id": "esp-2231",
+"nombre": "Laguna San Luis",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.4268,
+"lon": -61.0828,
+"km2": 6.6,
+"cerca": "Paula"
+},
+{
+"id": "esp-2573",
+"nombre": "Embalse San Felipe",
+"prov": "San Luis",
+"tipo_agua": "embalse",
+"lat": -32.8111,
+"lon": -65.4737,
+"km2": 6.6,
+"cerca": "Renca"
+},
+{
+"id": "esp-1669",
+"nombre": "Laguna La Tigra",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.4656,
+"lon": -58.1232,
+"km2": 6.6,
+"cerca": "General Guido"
+},
+{
+"id": "esp-2250",
+"nombre": "Laguna Santa Juana",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.7612,
+"lon": -57.5516,
+"km2": 6.6,
+"cerca": "Santo Domingo"
+},
+{
+"id": "esp-2553",
+"nombre": "Embalse La Florida",
+"prov": "San Luis",
+"tipo_agua": "embalse",
+"lat": -33.1123,
+"lon": -66.0231,
+"km2": 6.3,
+"cerca": "La Florida"
+},
+{
+"id": "esp-1038",
+"nombre": "Laguna El Carancho",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.2088,
+"lon": -58.1754,
+"km2": 6.3,
+"cerca": "Pila"
+},
+{
+"id": "esp-159",
+"nombre": "Lago Escondido",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "lago",
+"lat": -54.6527,
+"lon": -67.7979,
+"km2": 6.3,
+"cerca": "Laguna Escondida"
+},
+{
+"id": "esp-266",
+"nombre": "Lago Stonge",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -42.7773,
+"lon": -71.8982,
+"km2": 6.2,
+"cerca": "Villa Futalaufquen"
+},
+{
+"id": "esp-2491",
+"nombre": "Lagunas Indio Muerto",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.4609,
+"lon": -59.6695,
+"km2": 6.2,
+"cerca": "Cazón"
+},
+{
+"id": "esp-2429",
+"nombre": "Laguna Vichahuel",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.1433,
+"lon": -58.6469,
+"km2": 6.0,
+"cerca": "Casalins"
+},
+{
+"id": "esp-459",
+"nombre": "Laguna Calise",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.8782,
+"lon": -61.0471,
+"km2": 5.9,
+"cerca": "Zavalía"
+},
+{
+"id": "esp-2548",
+"nombre": "Embalse Ingeniero Carlos F. Roggero",
+"prov": "Buenos Aires",
+"tipo_agua": "embalse",
+"lat": -34.6855,
+"lon": -58.8729,
+"km2": 5.9,
+"cerca": "Francisco Álvarez"
+},
+{
+"id": "esp-105",
+"nombre": "Lago Amalia",
+"prov": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+"tipo_agua": "lago",
+"lat": -53.5896,
+"lon": -68.449,
+"km2": 5.8,
+"cerca": "Río Grande"
+},
+{
+"id": "esp-2547",
+"nombre": "Embalse Ingeniero A. Medina Allende",
+"prov": "Córdoba",
+"tipo_agua": "embalse",
+"lat": -31.8626,
+"lon": -65.0275,
+"km2": 5.8,
+"cerca": "Villa La Viña"
+},
+{
+"id": "esp-217",
+"nombre": "Lago Mogote",
+"prov": "Santa Cruz",
+"tipo_agua": "lago",
+"lat": -47.8303,
+"lon": -72.4394,
+"km2": 5.8,
+"cerca": "Hipólito Yrigoyen"
+},
+{
+"id": "esp-269",
+"nombre": "Lago Suñica",
+"prov": "Chubut",
+"tipo_agua": "lago",
+"lat": -43.1108,
+"lon": -71.0713,
+"km2": 5.6,
+"cerca": "Lago Rosario"
+},
+{
+"id": "esp-2552",
+"nombre": "Embalse La Angostura",
+"prov": "Tucumán",
+"tipo_agua": "embalse",
+"lat": -26.9189,
+"lon": -65.6953,
+"km2": 5.4,
+"cerca": "El Mollar"
+},
+{
+"id": "esp-772",
+"nombre": "Laguna de Ramírez",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -33.454,
+"lon": -59.8662,
+"km2": 5.3,
+"cerca": "Ramallo"
+},
+{
+"id": "esp-1601",
+"nombre": "Laguna La Petrona",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -39.5042,
+"lon": -62.8522,
+"km2": 5.2,
+"cerca": "Pedro Luro"
+},
+{
+"id": "esp-751",
+"nombre": "Laguna de los Toldos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.7257,
+"lon": -59.3363,
+"km2": 5.0,
+"cerca": "El Trigo"
+},
+{
+"id": "esp-282",
+"nombre": "Lago Villarino",
+"prov": "Neuquén",
+"tipo_agua": "lago",
+"lat": -40.4432,
+"lon": -71.583,
+"km2": 5.0,
+"cerca": "Villa Traful"
+},
+{
+"id": "esp-1905",
+"nombre": "Laguna Los Toldos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.0326,
+"lon": -61.026,
+"km2": 4.9,
+"cerca": "Los Toldos"
+},
+{
+"id": "esp-1468",
+"nombre": "Laguna La Cautiva",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.654,
+"lon": -61.7755,
+"km2": 4.8,
+"cerca": "San Esteban"
+},
+{
+"id": "esp-2434",
+"nombre": "Laguna Villanueva",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.0233,
+"lon": -58.486,
+"km2": 4.6,
+"cerca": "General Belgrano"
+},
+{
+"id": "esp-774",
+"nombre": "Laguna de Rocha",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.6968,
+"lon": -60.6825,
+"km2": 4.6,
+"cerca": "Irala"
+},
+{
+"id": "esp-2538",
+"nombre": "Embalse de Escaba",
+"prov": "Catamarca",
+"tipo_agua": "embalse",
+"lat": -27.6601,
+"lon": -65.7762,
+"km2": 4.4,
+"cerca": "Las Chacritas"
+},
+{
+"id": "esp-1207",
+"nombre": "Laguna El Vecino",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.5066,
+"lon": -57.5909,
+"km2": 4.4,
+"cerca": "Dolores"
+},
+{
+"id": "esp-1196",
+"nombre": "Laguna El Toro",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.8352,
+"lon": -61.4305,
+"km2": 4.4,
+"cerca": "San Román"
+},
+{
+"id": "esp-1899",
+"nombre": "Laguna Los Rengos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.2409,
+"lon": -57.6161,
+"km2": 4.3,
+"cerca": "Dolores"
+},
+{
+"id": "esp-839",
+"nombre": "Laguna del Cura",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.6515,
+"lon": -60.9729,
+"km2": 4.2,
+"cerca": "12 de Octubre"
+},
+{
+"id": "esp-1014",
+"nombre": "Laguna El Asador",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.727,
+"lon": -58.1259,
+"km2": 4.1,
+"cerca": "Labardén"
+},
+{
+"id": "esp-1455",
+"nombre": "Laguna La Brava",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.8832,
+"lon": -57.9799,
+"km2": 4.1,
+"cerca": "Villa Laguna La Brava"
+},
+{
+"id": "esp-428",
+"nombre": "Laguna Blanca Grande",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.488,
+"lon": -60.8985,
+"km2": 4.1,
+"cerca": "Paula"
+},
+{
+"id": "esp-1210",
+"nombre": "Laguna El Vigilante",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.816,
+"lon": -61.3155,
+"km2": 4.1,
+"cerca": "Pontaut"
+},
+{
+"id": "esp-2354",
+"nombre": "Laguna Totoral",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.3105,
+"lon": -58.7472,
+"km2": 4.1,
+"cerca": "Abbott"
+},
+{
+"id": "esp-2565",
+"nombre": "Embalse Pichanas",
+"prov": "Córdoba",
+"tipo_agua": "embalse",
+"lat": -30.9188,
+"lon": -65.1718,
+"km2": 4.1,
+"cerca": "La Higuera"
+},
+{
+"id": "esp-604",
+"nombre": "Laguna Contreras",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.8271,
+"lon": -57.3432,
+"km2": 4.1,
+"cerca": "Santo Domingo"
+},
+{
+"id": "esp-630",
+"nombre": "Laguna de Almirón",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.0427,
+"lon": -57.7873,
+"km2": 4.0,
+"cerca": "Centro Guerrero"
+},
+{
+"id": "esp-638",
+"nombre": "Laguna de Bragado",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.0806,
+"lon": -60.4768,
+"km2": 4.0,
+"cerca": "Bragado"
+},
+{
+"id": "esp-2563",
+"nombre": "Embalse Paso de las Carretas",
+"prov": "San Luis",
+"tipo_agua": "embalse",
+"lat": -33.3163,
+"lon": -65.8838,
+"km2": 4.0,
+"cerca": "Saladillo"
+},
+{
+"id": "esp-784",
+"nombre": "Laguna de Todos Los Santos",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.2873,
+"lon": -60.0842,
+"km2": 3.9,
+"cerca": "Gobernador Ugarte"
+},
+{
+"id": "esp-1697",
+"nombre": "Laguna La Viznaga",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.5377,
+"lon": -61.6818,
+"km2": 3.9,
+"cerca": "Smith"
+},
+{
+"id": "esp-1465",
+"nombre": "Laguna La Carlota",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.6786,
+"lon": -61.3965,
+"km2": 3.9,
+"cerca": "Pontaut"
+},
+{
+"id": "esp-612",
+"nombre": "Laguna Cotis",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.1835,
+"lon": -59.242,
+"km2": 3.8,
+"cerca": "Antonio Carboni"
+},
+{
+"id": "esp-1881",
+"nombre": "Laguna Los Molles",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.08,
+"lon": -57.6039,
+"km2": 3.8,
+"cerca": "Cerro de la Gloria"
+},
+{
+"id": "esp-1640",
+"nombre": "Laguna La Salada",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -39.4615,
+"lon": -62.7012,
+"km2": 3.8,
+"cerca": "Pedro Luro"
+},
+{
+"id": "esp-1673",
+"nombre": "Laguna La Tigra",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -38.3427,
+"lon": -60.4431,
+"km2": 3.8,
+"cerca": "Tres Arroyos"
+},
+{
+"id": "esp-1044",
+"nombre": "Laguna El Carpincho",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -34.5788,
+"lon": -60.8923,
+"km2": 3.6,
+"cerca": "Junín"
+},
+{
+"id": "esp-2180",
+"nombre": "Laguna Sabalette o La Larga",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.341,
+"lon": -58.0834,
+"km2": 3.6,
+"cerca": "Sevigne"
+},
+{
+"id": "esp-2576",
+"nombre": "Embalse Valle Grande",
+"prov": "Mendoza",
+"tipo_agua": "embalse",
+"lat": -34.847,
+"lon": -68.524,
+"km2": 3.5,
+"cerca": "Rama Caída"
+},
+{
+"id": "esp-1699",
+"nombre": "Laguna La Yegua",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.8553,
+"lon": -59.1078,
+"km2": 3.4,
+"cerca": "Coronel Boerr"
+},
+{
+"id": "esp-1198",
+"nombre": "Laguna El Toruno",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.6781,
+"lon": -57.738,
+"km2": 3.4,
+"cerca": "General Guido"
+},
+{
+"id": "esp-1872",
+"nombre": "Laguna Los Horcones",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.06,
+"lon": -56.9842,
+"km2": 3.3,
+"cerca": "Barrio Kennedy"
+},
+{
+"id": "esp-1204",
+"nombre": "Laguna El Trigo",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.8368,
+"lon": -59.3866,
+"km2": 3.3,
+"cerca": "El Trigo"
+},
+{
+"id": "esp-1693",
+"nombre": "Laguna La Vigilancia",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.1672,
+"lon": -61.5416,
+"km2": 3.3,
+"cerca": "El Triunfo"
+},
+{
+"id": "esp-2223",
+"nombre": "Laguna San José",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.9503,
+"lon": -58.5642,
+"km2": 3.3,
+"cerca": "General Belgrano"
+},
+{
+"id": "esp-2454",
+"nombre": "Laguna Yeruá",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.9301,
+"lon": -57.5395,
+"km2": 3.2,
+"cerca": "Santo Domingo"
+},
+{
+"id": "esp-1173",
+"nombre": "Laguna El Sauce",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.3396,
+"lon": -58.2619,
+"km2": 3.2,
+"cerca": "Jeppener"
+},
+{
+"id": "esp-865",
+"nombre": "Laguna del Infiernillo",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.365,
+"lon": -59.6858,
+"km2": 3.2,
+"cerca": "Pedernales"
+},
+{
+"id": "esp-942",
+"nombre": "Laguna del Rincón",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -35.4191,
+"lon": -61.5752,
+"km2": 3.2,
+"cerca": "Smith"
+},
+{
+"id": "esp-910",
+"nombre": "Laguna del Palenquito",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -36.6815,
+"lon": -57.8746,
+"km2": 3.1,
+"cerca": "General Guido"
+},
+{
+"id": "esp-1907",
+"nombre": "Laguna Los Tres Reyes",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.9404,
+"lon": -60.592,
+"km2": 3.1,
+"cerca": "De La Garma"
+},
+{
+"id": "esp-2286",
+"nombre": "Laguna Siete Lomas",
+"prov": "Buenos Aires",
+"tipo_agua": "laguna",
+"lat": -37.1371,
+"lon": -57.6464,
+"km2": 3.0,
+"cerca": "Las Armas"
+},
+{
+"id": "esp-2551",
+"nombre": "Embalse La Alumbrera 2",
+"prov": "Catamarca",
+"tipo_agua": "embalse",
+"lat": -27.3362,
+"lon": -66.5632,
+"km2": 2.9,
+"cerca": "Farallón Negro"
+},
+{
+"id": "esp-2554",
+"nombre": "Embalse La Huertita",
+"prov": "San Luis",
+"tipo_agua": "embalse",
+"lat": -32.4278,
+"lon": -65.7241,
+"km2": 2.2,
+"cerca": "San Martín"
+},
+{
+"id": "esp-2579",
+"nombre": "Laguna La Ciénaga",
+"prov": "Jujuy",
+"tipo_agua": "embalse",
+"lat": -24.4244,
+"lon": -65.285,
+"km2": 2.1,
+"cerca": "El Carmen"
+}
+]

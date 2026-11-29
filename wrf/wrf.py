@@ -5,8 +5,8 @@ Modelo WRF del SMN para Pesca MDP.
 - Fuente: pronóstico WRF de 4 km del Servicio Meteorológico Nacional, datos abiertos en Amazon
   (bucket público smn-ar-wrf, sin cuenta). Licencia CC BY 2.5 AR: se cita al SMN.
 - Corre cada hora: busca la última corrida completa y, si ya la mandó, termina en segundos.
-- Puntos: las localidades costeras (puntos.json) + los aeropuertos de Argentina que publican METAR
-  (las coordenadas se leen en el momento, así coinciden con donde se mide).
+- Puntos: las localidades costeras (puntos.json), las lagunas, lagos y embalses más importantes (espejos.json)
+  y los aeropuertos de Argentina que publican METAR (las coordenadas se leen en el momento, así coinciden con donde se mide).
 - Por cada punto manda, hora por hora (72 h): temperatura, viento (km/h), dirección, lluvia (mm en la hora) y humedad.
   No trae ráfagas ni nubosidad. La presión del archivo es la de superficie (no la de nivel del mar): no se manda.
 - Lo manda firmado al worker de Pesca (pizarron-api, /api/interno/wrf). Sin claves en el código:
@@ -131,6 +131,14 @@ def cargar_puntos():
     with open(os.path.join(AQUI, "puntos.json"), encoding="utf-8") as f:
         for p in json.load(f):
             pts.append({"id": p["id"], "nombre": p["nombre"], "lat": p["lat"], "lon": p["lon"], "tipo": "costa"})
+    # Lagunas, lagos y embalses más importantes del país (por superficie), para que el clima sirva tierra adentro.
+    ruta = os.path.join(AQUI, "espejos.json")
+    if os.path.exists(ruta):
+        with open(ruta, encoding="utf-8") as f:
+            esp = json.load(f)
+        for p in esp:
+            pts.append({"id": p["id"], "nombre": p["nombre"], "lat": p["lat"], "lon": p["lon"], "tipo": "espejo"})
+        log("Lagunas, lagos y embalses:", len(esp))
     try:
         t = pedir(METAR_URL, timeout=60)
         est = json.loads(t.decode("utf-8")) if t else []
@@ -229,6 +237,23 @@ def main():
     else:
         log("La lluvia viene por hora (como dice la documentación).")
     datos["lluvia"] = np.clip(datos["lluvia"], 0, None)
+
+    # Control de calidad: lo que está fuera de lo posible se descarta. Si a la corrida le falta la temperatura o el viento
+    # en la mayoría de los datos (por ejemplo, porque el SMN cambió el formato), no se manda nada: queda la corrida anterior
+    # y la app la va dejando de lado sola a medida que envejece (pesa la mitad después de 24 h y se deja de usar a las 36 h).
+    RANGOS = {"temp": (-30, 50), "viento": (0, 250), "dir": (0, 360), "lluvia": (0, 300), "hum": (0, 100)}
+    with np.errstate(invalid="ignore"):
+        for clave, (lo, hi) in RANGOS.items():
+            m = datos[clave]
+            fuera = (m < lo) | (m > hi)
+            if fuera.any():
+                log("Valores imposibles en %s: %d (se descartan)" % (clave, int(fuera.sum())))
+                m[fuera] = np.nan
+    for clave in ("temp", "viento"):
+        cub = float(np.mean(~np.isnan(datos[clave])))
+        if cub < 0.5:
+            log("La corrida trae %s en solo el %.0f %% de los datos: no se manda nada (queda la anterior)." % (clave, cub * 100))
+            sys.exit(1)
 
     salida = []
     for k, p in enumerate(puntos):
