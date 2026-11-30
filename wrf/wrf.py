@@ -139,6 +139,14 @@ def cargar_puntos():
         for p in esp:
             pts.append({"id": p["id"], "nombre": p["nombre"], "lat": p["lat"], "lon": p["lon"], "tipo": "espejo"})
         log("Lagunas, lagos y embalses:", len(esp))
+    # Puntos propios (uso personal, no figuran en el buscador de la app): se abren con un enlace.
+    ruta = os.path.join(AQUI, "puntos_extra.json")
+    if os.path.exists(ruta):
+        with open(ruta, encoding="utf-8") as f:
+            ext = json.load(f)
+        for p in ext:
+            pts.append({"id": p["id"], "nombre": p["nombre"], "lat": p["lat"], "lon": p["lon"], "tipo": "propio"})
+        log("Puntos propios:", len(ext))
     try:
         t = pedir(METAR_URL, timeout=60)
         est = json.loads(t.decode("utf-8")) if t else []
