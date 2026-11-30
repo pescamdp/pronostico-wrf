@@ -11,6 +11,8 @@ Modelo WRF del SMN para Pesca MDP.
   No trae ráfagas ni nubosidad. La presión del archivo es la de superficie (no la de nivel del mar): no se manda.
 - Lo manda firmado al worker de Pesca (pizarron-api, /api/interno/wrf). Sin claves en el código:
   RELEVO_SECRET y WORKER_URL las carga GitHub como secretos del repositorio.
+- Mapa del tiempo de la app: además arma una grilla regular de 0,2° (viento, temperatura y lluvia) para las horas
+  que van de 2 h antes a 30 h después de ahora y la sube al worker (/api/interno/grilla), una hora por envío.
 - Al terminar deja anotada la corrida en estado/ultima-corrida.txt (así el repositorio tiene actividad
   y GitHub no apaga el horario a los 60 días).
 """
@@ -43,6 +45,11 @@ ESTADO = os.path.join(AQUI, "..", "estado", "ultima-corrida.txt")
 TMP = "/tmp/wrf_actual.nc"
 UA = {"User-Agent": "PescaMDP-wrf/1.0 (+https://pescamardelplata.app)"}
 HORAS = 72
+# Grilla del mapa (la misma en el repositorio de modelos GFS): de norte a sur y de oeste a este.
+G_N, G_S, G_O, G_E, G_D = -19.0, -57.0, -76.0, -46.0, 0.2
+G_NJ = int(round((G_N - G_S) / G_D)) + 1
+G_NI = int(round((G_E - G_O) / G_D)) + 1
+GRILLA_ANTES, GRILLA_DESPUES = 2, 30
 # (variable del archivo, clave de salida, factor, decimales)
 VARS = [("T2", "temp", 1.0, 1), ("magViento10", "viento", 3.6, 1), ("dirViento10", "dir", 1.0, 0),
         ("PP", "lluvia", 1.0, 1), ("HR2", "hum", 1.0, 0)]
@@ -184,6 +191,69 @@ def r(x, d):
     return round(float(x), d) if d else int(round(float(x)))
 
 
+# ---------------------------------------------------------------- grilla del mapa
+def indices_grilla(ds):
+    """A qué celda de la grilla regular cae cada punto del WRF (que viene en su propia proyección)."""
+    LA = np.array(ds.variables["lat"][:], dtype="float64").ravel()
+    LO = np.array(ds.variables["lon"][:], dtype="float64").ravel()
+    jj = np.rint((G_N - LA) / G_D).astype(np.int64)
+    ii = np.rint((LO - G_O) / G_D).astype(np.int64)
+    ok = (jj >= 0) & (jj < G_NJ) & (ii >= 0) & (ii < G_NI)
+    return np.where(ok, jj * G_NI + ii, -1)
+
+
+def a_grilla(idx, campo):
+    """Promedio de los puntos del WRF que caen en cada celda (NaN donde no hay)."""
+    v = np.asarray(campo, dtype="float64").ravel()
+    ok = (idx >= 0) & np.isfinite(v)
+    n = G_NJ * G_NI
+    suma = np.bincount(idx[ok], weights=v[ok], minlength=n)
+    cant = np.bincount(idx[ok], minlength=n)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        return np.where(cant > 0, suma / np.maximum(cant, 1), np.nan)
+
+
+def enteros(a, fac=10.0):
+    return [None if not np.isfinite(x) else int(round(float(x) * fac)) for x in a]
+
+
+def enviar_grillas(corrida, grillas, pp_acum):
+    """grillas: {hora UTC 'AAAA-MM-DDTHH': {"u","v","t","pp"}}. Manda una hora por envío."""
+    horas = sorted(grillas)
+    enviadas = 0
+    for k, h in enumerate(horas):
+        g = grillas[h]
+        if "u" not in g:
+            continue
+        pp = g.get("pp")
+        if pp is not None and pp_acum:
+            ant = grillas.get(horas[k - 1]) if k > 0 else None
+            pp = np.clip(pp - ant["pp"], 0, None) if ant is not None and ant.get("pp") is not None else None
+        cuerpo = {"modelo": "wrf", "corrida": corrida, "hora": h,
+                  "grilla": {"n": G_N, "o": G_O, "d": G_D, "ni": G_NI, "nj": G_NJ},
+                  "vars": {"u": enteros(g["u"]), "v": enteros(g["v"]), "t": enteros(g["t"])}}
+        if pp is not None:
+            cuerpo["vars"]["r"] = enteros(np.clip(pp, 0, 300))
+        b = json.dumps(cuerpo, separators=(",", ":")).encode("utf-8")
+        if SIN_ENVIO:
+            with open("grilla-wrf-%s.json" % h, "wb") as f:
+                f.write(b)
+            enviadas += 1
+            continue
+        firma = hmac.new(SECRET.encode("utf-8"), b, hashlib.sha256).hexdigest()
+        req = urllib.request.Request(WORKER + "/api/interno/grilla", data=b, method="POST",
+                                     headers={"Content-Type": "application/json", "X-Firma": firma, **UA})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                resp.read()
+                enviadas += 1
+        except urllib.error.HTTPError as e:
+            log("Grilla %s: respuesta del worker %s %s" % (h, e.code, e.read()[:150]))
+        except Exception as e:
+            log("Grilla %s: no se pudo enviar (%s)" % (h, e))
+    log("Grillas del mapa enviadas: %d de %d (%.0f KB cada una aprox.)" % (enviadas, len(horas), len(b) / 1024 if horas else 0))
+
+
 # ---------------------------------------------------------------- principal
 def main():
     t0 = time.time()
@@ -203,6 +273,11 @@ def main():
     log("Puntos:", len(puntos))
 
     J = I = None
+    GI = None
+    grillas = {}
+    ahora_utc = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+    desde_g = ahora_utc - dt.timedelta(hours=GRILLA_ANTES + 1)     # una hora más para calcular la lluvia horaria
+    hasta_g = ahora_utc + dt.timedelta(hours=GRILLA_DESPUES)
     datos = {clave: np.full((HORAS, len(puntos)), np.nan) for _, clave, _, _ in VARS}
     horas = []
     faltan = 0
@@ -229,6 +304,29 @@ def main():
                 if var in ds.variables:
                     campo = np.array(ds.variables[var][0], dtype="float64")
                     datos[clave][fh - 1, :] = campo[J, I] * fac
+            valido = (ini + dt.timedelta(hours=fh)).replace(tzinfo=None)
+            if desde_g <= valido <= hasta_g:
+                try:
+                    if GI is None:
+                        GI = indices_grilla(ds)
+                    g = {}
+                    if "magViento10" in ds.variables and "dirViento10" in ds.variables:
+                        spd = np.array(ds.variables["magViento10"][0], dtype="float64")
+                        dr = np.radians(np.array(ds.variables["dirViento10"][0], dtype="float64"))
+                        spd[(spd < 0) | (spd > 80)] = np.nan
+                        g["u"] = a_grilla(GI, -spd * np.sin(dr))
+                        g["v"] = a_grilla(GI, -spd * np.cos(dr))
+                    if "T2" in ds.variables:
+                        t2 = np.array(ds.variables["T2"][0], dtype="float64")
+                        t2[(t2 < -40) | (t2 > 55)] = np.nan
+                        g["t"] = a_grilla(GI, t2)
+                    if "PP" in ds.variables:
+                        pp = np.array(ds.variables["PP"][0], dtype="float64")
+                        pp[(pp < 0) | (pp > 2000)] = np.nan
+                        g["pp"] = a_grilla(GI, pp)
+                    grillas[valido.strftime("%Y-%m-%dT%H")] = g
+                except Exception as e:
+                    log("No se pudo armar la grilla del plazo", fh, e)
         finally:
             ds.close()
         horas.append((ini + dt.timedelta(hours=fh) - dt.timedelta(hours=3)).strftime("%Y-%m-%dT%H:00"))
@@ -239,7 +337,8 @@ def main():
     # Lluvia: según la documentación es lo que cae en la hora; si viniera acumulada desde el inicio, se pasa a horaria.
     pp = datos["lluvia"]
     dif = np.diff(pp, axis=0)
-    if np.nanmax(pp) > 0 and not (dif < -0.01).any():
+    pp_acum = bool(np.nanmax(pp) > 0 and not (dif < -0.01).any())
+    if pp_acum:
         log("La lluvia viene acumulada desde el inicio: se pasa a mm por hora.")
         datos["lluvia"] = np.clip(np.diff(np.vstack([np.zeros((1, pp.shape[1])), pp]), axis=0), 0, None)
     else:
@@ -279,6 +378,7 @@ def main():
         with open("salida-wrf.json", "w", encoding="utf-8") as f:
             json.dump({"modelo": "WRF-SMN", "corrida": corrida, "puntos": salida}, f, ensure_ascii=False)
         log("Guardado en salida-wrf.json (sin enviar).")
+        enviar_grillas(corrida, grillas, pp_acum)
         return
 
     ok = True
@@ -300,6 +400,10 @@ def main():
             log("No se pudo enviar:", e)
     if not ok:
         sys.exit(1)
+    try:
+        enviar_grillas(corrida, grillas, pp_acum)
+    except Exception as e:
+        log("No se pudieron mandar las grillas del mapa:", e)
     escribir_estado(corrida, len(salida))
     log("Listo en %.0f s." % (time.time() - t0))
 
